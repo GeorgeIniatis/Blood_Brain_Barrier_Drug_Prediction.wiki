@@ -1,9 +1,12 @@
-# Timelog
+## Project Details
 
-* Predicting drugs that can cross the blood-brain-barrier
-* George Iniatis
-* 2329642
-* Jake Lever
+Project Name: Predicting drugs that can cross the blood-brain-barrier
+
+Student Name: George Iniatis
+
+Student ID: 2329642
+
+Supervisor: Dr. Jake Lever
 
 ## Week 2
 
