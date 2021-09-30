@@ -1,4 +1,4 @@
-# Meeting Minutes
+## Meeting Minutes
 The supervisor gave a short introduction of the project and outlined a provisional timetable
 
  1. Literature review. The supervisor mentioned that he will send emails with helpful information in the following days.
@@ -16,6 +16,6 @@ The supervisor and I agreed that Meeting Minutes will be provided as well as a P
 
 A provisional weekly meeting was set for 2pm every Friday
 
-# Plan of action
+## Plan of action
  - Look at literature
  - Try to find some already existing datasets of drugs and their relation to the BBB
