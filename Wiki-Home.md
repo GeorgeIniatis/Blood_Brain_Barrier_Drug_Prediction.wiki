@@ -1,6 +1,4 @@
-# Meeting Minutes
-
-# Plans of Action 
+# Meeting Minutes & Plans of Action
 
 # Status Reports
 
