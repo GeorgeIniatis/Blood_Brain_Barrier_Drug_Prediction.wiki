@@ -1,5 +1,5 @@
 ## Meeting Minutes
-The supervisor gave a short introduction of the project and outlined a provisional timetable
+The supervisor gave a detailed introduction of the project and outlined a provisional timetable
 
  1. Literature review. The supervisor mentioned that he will send emails with helpful information in the following days.
  2. Data generation. Create a new dataset of drugs that are known to pass the barrier and of those that cannot. Could augment already made dataset from the literature review. Could also use automated google searches. The more data the better for our model in the future
@@ -10,7 +10,7 @@ The supervisor gave a short introduction of the project and outlined a provision
  7. (Optional/If there is time) Produce a web app.
  8. Writing dissertation
 
-The supervisor suggested to use the first few weeks efficiently before any coursework is set
+The supervisor suggested to use the first few weeks as efficiently as possible before any coursework is set
  
 The supervisor and I agreed that Meeting Minutes will be provided as well as a Plan of Action for the following week after every meeting. These will be stored in the project’s wiki page at GitHub
 
