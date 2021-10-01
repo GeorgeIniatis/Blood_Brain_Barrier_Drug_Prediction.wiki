@@ -4,7 +4,7 @@ The supervisor gave a detailed introduction of the project and outlined a provis
  1. Literature review. The supervisor mentioned that he will send emails with helpful information in the following days.
  2. Data generation. Create a new dataset of drugs that are known to pass the barrier and of those that cannot. Could augment already made dataset from the literature review. Could also use automated google searches. The more data the better for our model in the future
  3. Feature engineering/extraction. Usage of QSAR
- 4. Training the model. The model could product a binary choice or a confidence %. Python libraries already exist
+ 4. Training the model. The model could produce a binary choice or a confidence %. Python libraries already exist and could be useful
  5. Evaluating the model
  6. At the very least produce a Jupyter notebook. 
  7. (Optional/If there is time) Produce a web app.
