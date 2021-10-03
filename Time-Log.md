@@ -15,4 +15,9 @@ Supervisor: Dr. Jake Lever
 * *2 hours* Reading the project guidance notes
 * *2 hours* Brain-storming and looking at ML
 * *0.5 hour* Meeting with supervisor
-* *0.5 hour* Writing meeting minutes and plan of action  
+* *0.5 hour* Writing meeting minutes and plan of action
+
+### 03 Oct 2021
+
+* *2 hours* Literature review
+
