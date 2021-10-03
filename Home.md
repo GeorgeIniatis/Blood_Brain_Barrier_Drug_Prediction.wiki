@@ -7,5 +7,5 @@
 * [Time Log](Time-Log)
 
 ## Other Files
-
+* [Literature Review Notes](Literature-Review-Notes)
 ## References
