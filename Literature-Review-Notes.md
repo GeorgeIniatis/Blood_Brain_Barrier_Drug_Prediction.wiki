@@ -1,5 +1,3 @@
-## Literature Review Notes
-
 ### A classification model for blood brain barrier penetration
 
 #### Link
