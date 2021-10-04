@@ -1,10 +1,10 @@
-### A classification model for blood brain barrier penetration
+## A classification model for blood brain barrier penetration
 
-#### Link
+### Link
 
 [https://www.sciencedirect.com/science/article/pii/S1093326319303547](https://www.sciencedirect.com/science/article/pii/S1093326319303547)
 
-#### Notes
+### Notes
 
 - Traditional approaches to evaluate BBB of a drug are expensive and time consuming
 - Multiple ML models have been created to provide predictions.
