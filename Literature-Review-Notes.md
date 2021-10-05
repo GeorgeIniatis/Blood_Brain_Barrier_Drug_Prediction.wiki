@@ -24,7 +24,7 @@
   - One using Random Forest
   - One using Multilayer Perceptron
   - One using Sequential Minimal Optimization
-  - All models ere validated using a 10-fold cross validation
+  - All models are validated using a 10-fold cross validation
 - A consensus model was created that gave similar results for both thresholds. Accuracy of 86% for threshold 1 and 87% for threshold 2
   - A consensus model trains and combines multiple classifiers
   - Mitigate overfitting problem of single classifiers
