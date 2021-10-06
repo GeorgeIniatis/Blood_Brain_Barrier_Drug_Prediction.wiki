@@ -3,9 +3,7 @@
 
 ## Status Reports
 
-## Time Log
-* [Time Log](Time-Log)
-
 ## Other Files
+* [Time Log](Time-Log)
 * [Literature Review Notes](Literature-Review-Notes)
 ## References
