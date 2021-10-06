@@ -5,5 +5,5 @@
 
 ## Other Files
 * [Time Log](Time-Log)
-* [Literature Review Notes](Literature-Review-Notes)
+* [Research Journal](Literature-Review-Notes)
 ## References
