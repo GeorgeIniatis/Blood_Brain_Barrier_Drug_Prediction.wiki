@@ -13,7 +13,7 @@ The supervisor encouraged me to keep reading papers and collecting any data I ca
 
 A discussion then followed about drug creation/discovery and delivery and some of the vocabulary that can be expected to been seen while going through papers
 
-## Plan of action
+## Action Plan
  - Continue looking at the literature and making notes
  - Try some automated google searches using DrugBank and the Drug Synonyms database
  - Look at SMILES format as well
