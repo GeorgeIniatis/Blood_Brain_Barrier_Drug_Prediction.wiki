@@ -15,4 +15,5 @@ A discussion then followed about drug creation/discovery and delivery and some o
 
 ## Plan of action
  - Continue looking at the literature and making notes
- - Try some automated google searches using DrugBank and the Drug Synonyms database. Look at SMILES formats as well
+ - Try some automated google searches using DrugBank and the Drug Synonyms database
+ - Look at SMILES formats as well
