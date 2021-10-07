@@ -19,3 +19,7 @@ A provisional weekly meeting was set for 2pm every Friday
 ## Plan of action
  - Look at literature
  - Try to find some already existing datasets of drugs and their relation to the BBB
+
+## Update
+ - Meeting was set for 1pm every Thursday over Zoom
+
