@@ -16,7 +16,7 @@ The supervisor and I agreed that Meeting Minutes will be provided as well as a P
 
 A provisional weekly meeting was set for 2pm every Friday
 
-## Plan of action
+## Action Plan
  - Look at literature
  - Try to find some already existing datasets of drugs and their relation to the BBB
 
