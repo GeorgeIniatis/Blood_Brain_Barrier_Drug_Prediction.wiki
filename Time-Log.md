@@ -30,3 +30,6 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Meeting with supervisor
 * *0.5 hour* Writing meeting minutes and plan of action
 
+### 8 Oct 2021
+* *2.5 hours* Restructuring of Research Journal
+
