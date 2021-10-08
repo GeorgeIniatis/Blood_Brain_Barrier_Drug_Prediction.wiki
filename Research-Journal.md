@@ -77,7 +77,8 @@ I learned about feature selection techniques, gained access to another database 
   
 ### Contribution
  - Use background information
- - 
+ - Creation of models with high accuracy
+ - Highlight important of polar surface area
 
 ### Related Works
  - Pointed me to [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) paper and dataset 
@@ -90,8 +91,8 @@ I learned about feature selection techniques, gained access to another database 
    - k-Nearest Neighbours (k-NN)
    - Quadratic Discriminant Analysis (QDA)
  - The classifiers were trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 8 molecular descriptors ,again taken from the same study.
-    - Molecular weight (MW)
-    - Polar surface area (PSA) 
+    - Molecular weight (MW) 
+    - Polar surface area (PSA) **Extremely Important**
     - Octanol/water partition (logP)
     - Number of hydrogen bond acceptors (HA) 
     - Number of hydrogen bond donors (HD)
@@ -100,6 +101,7 @@ I learned about feature selection techniques, gained access to another database 
     - Number of rotatable bonds (NRB)
  - Then sequential feature selection and genetic algorithms were used to select the most relevant descriptors and the classifiers were trained using the descriptors chosen by each algorithm. The selection of the most relevant features is crucial since it guarantees an improved prediction performance on one hand and a faster computation on the other by reducing the size of the features vectors
 - The performance of each classifier was individually evaluated by using a confusion matrix, ROC curve, and a test set (4:1 ratio used on the dataset)
+- The best classifiers after descriptor selection by GA were QDA and SVM with Polynomial kernel
 
 ### Conclusion
 This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and discovered the importance of the polar surface area of drugs in BBB permeability. 
