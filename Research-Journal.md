@@ -60,37 +60,29 @@ This study created a superior consensus model using a new curated dataset that c
 ## [A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach](https://www.researchsquare.com/article/rs-29117/v1)
 
 ### Summary
-This study aimed to produce improved models to predict the BBB permeability of drugs through the use of sequential feature selection (SFS) and genetic algorithms (GA). These algorithms select the most relevant descriptors and therefore should improve the predictive ability of the models. Six classifiers were initially trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 8 descriptors and would act as the baseline for the study. Then SFS and GA were performed independently and the same classifiers were trained again using the subset of descriptors chosen by each algorithm and compared with the baseline. 
+This study aimed to produce improved models to predict the BBB permeability of drugs through the use of sequential feature selection (SFS) and genetic algorithms (GA). These algorithms select the most relevant descriptors and therefore should improve the predictive ability of the models. Six different classifiers were initially trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 8 molecular descriptors ,again taken from the same study, and would act as the baseline for the study. Then SFS and GA were performed independently and the same classifiers were trained again using the subset of descriptors chosen by each algorithm and compared with the baseline. 
 
 The highest overall accuracy without feature selection was 93.35%. This accuracy increased with sequential feature selection and genetic algorithms on multiple classifiers. The highest accuracy 96.23% was obtained after performing the genetic algorithms on the feature vector. Genetic algorithms with fitness function based on the performance of a support vector machine (SVM) led to an increase in accuracy of all the classifiers unlike sequential feature selection which led the study to conclude that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors for brain permeability.
 
 Finally the study discovered the importance of the polar surface area of drugs in BBB permeability
-
-
-
-
-
 
 ### Context
 
 ### Problem
 
 ### Contribution
+ - Background information useful
 
 ### Related Works
-- Pointed me to [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) paper and dataset 
+ - Pointed me to [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) paper and dataset 
 
 ### Methods
-
-### Outcomes
-
-### Conclusion
-
-### Notes
-
-- Background information useful
-- 5 different classifiers were initially trained on a dataset using 8 molecular descriptors
-  - Based on a correlation study. 8 molecular descriptors were chosen
+ - Six different classifiers were trained
+   - Support Vector Machines (SVM) with Linear, Polynomial and RBF kernels
+   - Linear Discriminant Analysis (LDA)
+   - k-Nearest Neighbours (k-NN)
+   - Quadratic Discriminant Analysis (QDA)
+ - The classifiers were trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 8 molecular descriptors ,again taken from the same study.
     - Molecular weight (MW)
     - Polar surface area (PSA) 
     - Octanol/water partition (logP)
@@ -99,13 +91,20 @@ Finally the study discovered the importance of the polar surface area of drugs i
     - pKa (Strongest acid) 
     - pKa (Strongest base)
     - Number of rotatable bonds (NRB)
-  - Classifiers used
-    - Support Vector Machines (SVM) with Linear, Polynomial and RBF kernels
-    - Linear Discriminant Analysis (LDA)
-    - k-Nearest Neighbours (k-NN)
-    - Quadratic Discriminant Analysis (QDA)
+ - Then sequential feature selection and genetic algorithms were used to select the most relevant descriptors and the classifiers were trained using the descriptors chosen by each algorithm. The selection of the most relevant features is crucial since it guarantees an improved prediction performance on one hand and a faster computation on the other by reducing the size of the features vectors
+
+    
+
+### Outcomes
+
+### Conclusion
+
+### Notes
+
+
+
   - The performance of each classifier was individually evaluated by using the confusion matrix technique. ROC curve was also used
-  - Then sequential feature selection and genetic algorithms were used to select the most relevant descriptors and the classifiers were trained using the descriptors chosen by each algorithm. The selection of the most relevant features is crucial since it guarantees an improved prediction performance on one hand and a faster computation on the other by reducing the size of the features vectors
+  
   
 
 - Binary models have so far reached a higher prediction accuracy
