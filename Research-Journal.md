@@ -20,7 +20,7 @@ Shortcomings of models:
  - Creation of superior consensus model
 
 ### Related work
- - Pointed me to [Adenot's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset of 1692 compounds
+ - Pointed me to [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) paper and dataset of 1692 compounds
 
 ### Methods
  - Created 3 different classification models.
@@ -55,6 +55,8 @@ This study created a superior consensus model using a new curated dataset that c
 ## [A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach](https://www.researchsquare.com/article/rs-29117/v1)
 
 ### Summary
+This study aimed to compare the ability of sequential feature selection and genetic algorithms in selecting the most relevant drug descriptors
+
 
 ### Context
 
@@ -63,6 +65,7 @@ This study created a superior consensus model using a new curated dataset that c
 ### Contribution
 
 ### Related Works
+- Pointed me to [Zhao's et al](https://pubs.acs.org/doi/10.1021/ci600312d) paper 
 
 ### Methods
 
@@ -76,11 +79,11 @@ This study created a superior consensus model using a new curated dataset that c
 - 5 different classifiers were initially trained on a dataset using 8 molecular descriptors
   - Based on a correlation study. 8 molecular descriptors were chosen
     - Molecular weight (MW)
-    - Polar surface area (PSA) **Very important**
+    - Polar surface area (PSA) 
     - Octanol/water partition (logP)
-    - Number of hydrogen bond acceptors (HA) **Very Important**
+    - Number of hydrogen bond acceptors (HA) 
     - Number of hydrogen bond donors (HD)
-    - pKa (Strongest acid) **Very Important**
+    - pKa (Strongest acid) 
     - pKa (Strongest base)
     - Number of rotatable bonds (NRB)
   - Classifiers used
