@@ -14,7 +14,7 @@ Shortcomings of models:
  - &quot;Training neural network models with many hidden layers may lead to overfitting which in turn causes poor performance in external test data sets. Additionally, this potential pitfall can be overcome by reducing the amount of training, using cross validation and introducing bootstrapping method. The bootstrapping method uses all the data to train the network and evaluate performance [20]. The use of external test/validation data sets is a fool-proof method to test for over-training or over-fitting.&quot;
 
 ### Contribution
- - Useful vocabular of abbreviations
+ - Useful vocabulary of abbreviations
  - Large curated dataset
  - Identification of substructures (Table 13) that seem to influence brain permeability
  - Creation of superior consensus model
