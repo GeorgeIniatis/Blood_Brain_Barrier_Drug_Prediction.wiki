@@ -1,36 +1,43 @@
-## A classification model for blood brain barrier penetration
+## [A classification model for blood brain barrier penetration](https://www.sciencedirect.com/science/article/pii/S1093326319303547)
 
-### Link
+### Summary
+This study aimed to produce improved models to predict the BBB permeability of drugs since traditional methods are time consuming and expensive. It used a dataset of 605 compounds with 2 classification thresholds using the Brain/Plasma ratio. The B/P ratio is the most appropriate method to determine the extent of brain penetration when analysing brain pharmacokinetics (Threshold-1: Brain/Plasma ≥ 0.6 as BBB+ and Brain/Plasma < 0.6 as BBB- and Threshold-2: Brain/Plasma > 0.6 as BBB+ and Brain/Plasma<0.3 as BBB-). The dataset was curated to remove duplicates, inorganic material, mixtures and compounds with both BBB+ and BBB- natures. It was then divided into training and testing sets in a 4:1 ration although the sets varied a bit for the 2 thresholds and multiple classification models were trained. A single model could not produce good results for both thresholds and therefore a consensus model was build that gave similar results for both of them with an accuracy of 86% for threshold 1 and 87% for threshold 2. A consensus model trains and combines multiple classifiers and therefore mitigates overfitting problem associated with a single classifier, however, it naturally requires more computational power. This consensus model was proved to be superior to models built in the past by other studies after the Accuracy, Matthew's Correlation Coefficient, Sensitivity, Specificity, and Correct Classification Ratio were compared. Finally the study discovered a list of corroborated substructures that were more prevalent in BBB+ compounds and drugs.
 
-[https://www.sciencedirect.com/science/article/pii/S1093326319303547](https://www.sciencedirect.com/science/article/pii/S1093326319303547)
+### Context
+This is the first paper I read while researching the project topic. I learned how other people tackled the problem and what methods they used and I gained access to a dataset that I could then use to construct my own.
 
-### Notes
+### Problem
+Multiple classification models have been built in the past by previous studies for the same purpose however they used small datasets that couldn't generalise effectively to other external datasets, since they didn't have access to them or they didn't exist at the time. Therefore these models are not suitable for high-throughput screening of new drugs.
 
-- Introduction could be useful when writing the dissertation, but medical terminology should be kept at a minimum. Look at the paper&#39;s sources
-- Traditional approaches to evaluate BBB of a drug are expensive and time consuming
-- Multiple ML models have been created to provide predictions.
-  - They used small datasets that couldn&#39;t generalise effectively to other datasets
-  - Lack of large external datasets to use for testing purposes
-  - &quot;Neural network model development requires higher computational time. This shortcoming can be rectified by removing each input variable node of the neural network and then observing its performance. Some regression-like methods are used to understand the specific connection weights related to input variables that can be removed without altering the performance.&quot;
-  - &quot;Training neural network models with many hidden layers may lead to overfitting which in turn causes poor performance in external test data sets. Additionally, this potential pitfall can be overcome by reducing the amount of training, using cross validation and introducing bootstrapping method. The bootstrapping method uses all the data to train the network and evaluate performance [20]. The use of external test/validation data sets is a fool-proof method to test for over-training or over-fitting.&quot;
-- Dataset of 605 BBB+ compounds (Not drugs?)
-  - Curated to remove duplicates, inorganic material, and mixtures. Compounds with both BBB+ and BBB-natures were also removed
-  - Randomly divided into training and testing sets in a 4:1 ration
-- External dataset 1692 world drug index.
-  - Need to search for it
-- Dataset of 132 in-house compounds.
-- Used 2 different thresholds
-- Created 3 different models.
-  - One using Random Forest
-  - One using Multilayer Perceptron
-  - One using Sequential Minimal Optimization
-  - All models are validated using a 10-fold cross validation
-- A consensus model was created that gave similar results for both thresholds. Accuracy of 86% for threshold 1 and 87% for threshold 2
-  - A consensus model trains and combines multiple classifiers
-  - Mitigate overfitting problem of single classifiers
-  - Naturally require high computational power
-- The model was proved to be superior to previous ones. Criteria used: Accuracy, Matthew&#39;s correlation coefficient, sensitivity, specificity, and correct classification ratio
-- &quot;Lipophilicity (logP; lipophilicity for neutral compounds) and logD (lipophilicity of ionizable compounds) is considered as a major descriptor for BBB penetration as hydrophilic compounds cannot penetrate BBB [3,4]. The AlogP value of compounds with BBB permeability was found in the range of 1.5-2.5 [3].&quot;
+Shortcomings of models:
+ - &quot;Neural network model development requires higher computational time. This shortcoming can be rectified by removing each input variable node of the neural network and then observing its performance. Some regression-like methods are used to understand the specific connection weights related to input variables that can be removed without altering the performance.&quot;
+ - &quot;Training neural network models with many hidden layers may lead to overfitting which in turn causes poor performance in external test data sets. Additionally, this potential pitfall can be overcome by reducing the amount of training, using cross validation and introducing bootstrapping method. The bootstrapping method uses all the data to train the network and evaluate performance [20]. The use of external test/validation data sets is a fool-proof method to test for over-training or over-fitting.&quot;
+
+### Contribution
+ - Useful vocabular of abbreviations
+ - Large curated dataset
+ - Identification of substructures (Table 13) that seem to influence brain permeability
+ - Creation of superior consensus model
+
+### Related work
+ - Pointed me to [Adenot's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset of 1692 compounds
+
+### Methods
+ - Created 3 different classification models.
+   - One using Random Forest
+   - One using Multilayer Perceptron
+   - One using Sequential Minimal Optimization
+ - Combined these models to produce 4 consensus models
+ - All models were validated using a 10-fold cross validation, external testing sets and y-scrambling 
+ - The models performance was measured by using the following metrics: 
+   - Accuracy
+   - Matthew's Correlation Coefficient
+   - Sensitivity
+   - Specificity
+   - Correct Classification Ratio
+   - For exact calculation see Section 2.5
+
+### Outcomes:
 - The greater number of BBB+ compounds and CNS drugs are in the range
   - 200 to 400 for Molecular Weight
   - -1 to +1 for AlogP
@@ -39,8 +46,11 @@
   - 0 to 8 for HBAs
   - 0 to 2 for HBDs
   - 0 – 6 for RBs
-  - Charge property is also important
-- Validation was attempted using two methods: (1) Y-scrambling and (2) external test sets
+  - Charge property is also important (Don't really understand it. Will have another look if needed)
+
+### Conclusions
+This study created a superior consensus model using a new curated dataset that can be used in the early screening for brain permeability and discovered a list of corroborated substructures that were more prevalent in BBB+ compounds and drugs.
+
 
 ## A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach
 
