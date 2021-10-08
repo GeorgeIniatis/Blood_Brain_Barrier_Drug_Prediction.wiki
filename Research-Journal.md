@@ -10,7 +10,7 @@ Finally the study discovered a list of corroborated substructures that were more
 ### Context
 This is the first paper I read while researching the project topic. I learned how other people tackled the problem and what methods they used and I gained access to a dataset that I could then use to construct my own.
 
-### Problem
+### Useful Information
 Multiple classification models have been built in the past by previous studies for the same purpose however they used small datasets that couldn't generalise effectively to other external datasets, since they didn't have access to them or they didn't exist at the time. Therefore these models are not suitable for high-throughput screening of new drugs.
 
 Shortcomings of models:
@@ -67,8 +67,15 @@ The highest overall accuracy without feature selection was 93.35%. This accuracy
 Finally the study discovered the importance of the polar surface area of drugs in BBB permeability
 
 ### Context
+I learned about feature selection techniques, gained access to another database and discovered some important descriptors that I could make us of when building my model.
 
-### Problem
+### Useful Information
+- Binary models have so far reached a higher prediction accuracy
+- Quantitative models attempt to qualify the permeability of the barrier to a a given drug by computing the logarithm of the ration of the concentration of he drug in the brain to that in blood (logBB) or its penetration rate (PR)
+  - Models based on logBB values are prone to biases introduced by the threshold setting
+- Classifiers can be trained using molecular descriptors
+  - Some classifiers also add the fingerprints of the molecules to reach better prediction
+  - Other classifiers also add take in mind the drug side effects
 
 ### Contribution
  - Background information useful
@@ -92,26 +99,23 @@ Finally the study discovered the importance of the polar surface area of drugs i
     - pKa (Strongest base)
     - Number of rotatable bonds (NRB)
  - Then sequential feature selection and genetic algorithms were used to select the most relevant descriptors and the classifiers were trained using the descriptors chosen by each algorithm. The selection of the most relevant features is crucial since it guarantees an improved prediction performance on one hand and a faster computation on the other by reducing the size of the features vectors
+- The performance of each classifier was individually evaluated by using the confusion matrix technique. ROC curve was also used
 
     
 
 ### Outcomes
 
 ### Conclusion
+This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and discovered the importance of the polar surface area of drugs in BBB permeability. 
 
 ### Notes
 
 
 
-  - The performance of each classifier was individually evaluated by using the confusion matrix technique. ROC curve was also used
+  
   
   
 
-- Binary models have so far reached a higher prediction accuracy
-  - Models based on logBB values are prone to biases introduced by the threshold setting
-- Classifiers can be trained using molecular descriptors
-  - Some classifiers also add the fingerprints of the molecules to reach better prediction
-  - Other classifiers also add take in mind the drug side effects
+
 - Dataset of 1593 drugs. 1283 BBB+, 310 BBB-
-  - 80% was used as a training set
-  - 20% as a testing set
+  - 4:1 ratio
