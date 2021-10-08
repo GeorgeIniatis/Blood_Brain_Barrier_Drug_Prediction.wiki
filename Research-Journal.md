@@ -70,18 +70,17 @@ Finally the study discovered the importance of the polar surface area of drugs i
 I learned about feature selection techniques, gained access to another database and discovered some important descriptors that I could make us of when building my model.
 
 ### Useful Information
-- Binary models have so far reached a higher prediction accuracy
-- Quantitative models attempt to qualify the permeability of the barrier to a a given drug by computing the logarithm of the ration of the concentration of he drug in the brain to that in blood (logBB) or its penetration rate (PR)
+- Binary models generally have a better predictionary accuracy than Quantitative models
+- Quantitative models attempt to quantify the brain permeability of a given drug by computing the logarithm of the ratio of the concentration of the drug in the brain to that in blood (logBB) or its penetration rate (PR)
   - Models based on logBB values are prone to biases introduced by the threshold setting
-- Classifiers can be trained using molecular descriptors
-  - Some classifiers also add the fingerprints of the molecules to reach better prediction
-  - Other classifiers also add take in mind the drug side effects
-
+- Classifiers can be trained using molecular descriptors, fingerprints of molecules and even the drug side effects
+  
 ### Contribution
  - Background information useful
 
 ### Related Works
  - Pointed me to [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) paper and dataset 
+ - Pointed me to [Burns' and Weaver's](https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/mathematical-model-for-prediction-of-drug-molecule-diffusion-across-the-bloodbrain-barrier/6E5CF40C8C811768DE26F72FA0EA6558) paper
 
 ### Methods
  - Six different classifiers were trained
@@ -109,12 +108,6 @@ I learned about feature selection techniques, gained access to another database 
 This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and discovered the importance of the polar surface area of drugs in BBB permeability. 
 
 ### Notes
-
-
-
-  
-  
-  
 
 
 - Dataset of 1593 drugs. 1283 BBB+, 310 BBB-
