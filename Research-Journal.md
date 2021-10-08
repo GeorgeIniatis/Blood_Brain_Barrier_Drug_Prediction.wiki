@@ -100,8 +100,8 @@ I learned about feature selection techniques, gained access to another database 
     - pKa (Strongest base)
     - Number of rotatable bonds (NRB)
  - Then sequential feature selection and genetic algorithms were used to select the most relevant descriptors and the classifiers were trained using the descriptors chosen by each algorithm. The selection of the most relevant features is crucial since it guarantees an improved prediction performance on one hand and a faster computation on the other by reducing the size of the features vectors
-- The performance of each classifier was individually evaluated by using a confusion matrix, ROC curve, and a test set (4:1 ratio used on the dataset)
-- The best classifiers after descriptor selection by GA were QDA and SVM with Polynomial kernel
+ - The performance of each classifier was individually evaluated by using a confusion matrix, ROC curve, and a test set (4:1 ratio used on the dataset)
+ - The best classifiers after descriptor selection by GA were QDA and SVM with Polynomial kernel
 
 ### Conclusion
 This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and discovered the importance of the polar surface area of drugs in BBB permeability. 
