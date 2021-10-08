@@ -37,7 +37,7 @@ Shortcomings of models:
    - Correct Classification Ratio
    - For exact calculation see Section 2.5
 
-### Outcomes:
+### Outcomes
 - The greater number of BBB+ compounds and CNS drugs are in the range
   - 200 to 400 for Molecular Weight
   - -1 to +1 for AlogP
@@ -52,11 +52,23 @@ Shortcomings of models:
 This study created a superior consensus model using a new curated dataset that can be used in the early screening for brain permeability and discovered a list of corroborated substructures that were more prevalent in BBB+ compounds and drugs.
 
 
-## A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach
+## [A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach](https://www.researchsquare.com/article/rs-29117/v1)
 
-### Link
+### Summary
 
-[https://www.researchsquare.com/article/rs-29117/v1](https://www.researchsquare.com/article/rs-29117/v1)
+### Context
+
+### Problem
+
+### Contribution
+
+### Related Works
+
+### Methods
+
+### Outcomes
+
+### Conclusion
 
 ### Notes
 
