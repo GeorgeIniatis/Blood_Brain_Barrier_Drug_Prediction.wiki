@@ -33,3 +33,6 @@ Supervisor: Dr. Jake Lever
 ### 8 Oct 2021
 * *2.5 hours* Restructuring of Research Journal
 
+### 9 Oct 2021
+* *3 hours* Literature review
+
