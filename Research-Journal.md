@@ -17,7 +17,7 @@ Shortcomings of models:
  - "Neural network model development requires higher computational time. This shortcoming can be rectified by removing each input variable node of the neural network and then observing its performance. Some regression-like methods are used to understand the specific connection weights related to input variables that can be removed without altering the performance."
  - "Training neural network models with many hidden layers may lead to overfitting which in turn causes poor performance in external test data sets. Additionally, this potential pitfall can be overcome by reducing the amount of training, using cross validation and introducing bootstrapping method. The bootstrapping method uses all the data to train the network and evaluate performance [20]. The use of external test/validation data sets is a fool-proof method to test for over-training or over-fitting."
 
-### Contribution
+### Contributions
  - Useful vocabulary of abbreviations
  - Useful background information
  - Large curated dataset
@@ -75,7 +75,7 @@ I learned about feature selection techniques and discovered some important descr
   - Models based on logBB values are prone to biases introduced by the threshold setting
 - Classifiers can be trained using molecular descriptors, fingerprints of molecules and even the drug side effects
   
-### Contribution
+### Contributions
  - Useful background information
  - Creation of models with high accuracy
  - Highlight important of polar surface area
@@ -103,10 +103,11 @@ I learned about feature selection techniques and discovered some important descr
  - The performance of each classifier was individually evaluated by using a confusion matrix, ROC curve, and a test set (4:1 ratio used on the dataset)
  - The best classifiers after descriptor selection by GA were QDA and SVM with Polynomial kernel
 
-### Conclusion
+### Conclusions
 This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and reiterated the importance of the polar surface area of drugs in BBB permeability. 
 
 ## [Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes](https://pubs.acs.org/doi/10.1021/ci600312d)
+
 
 ### Summary
 This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors and a chain fragmentation scheme were calculated which were then used to build prediction models using binomial partial least square regression (PLS) and recursive partitioning (RP). The models used a subset of the 19 descriptors or the chain fragmentation scheme and were trained using a modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset and were tested on two different sets, the first one being a subset of the the modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset simulating the same chemical space and the second one being a modified [Li's et al.](https://pubs.acs.org/doi/10.1021/ci050135u) dataset simulating a different chemical space.
@@ -131,7 +132,7 @@ Gained access to two great datasets and discovered important descriptors that I 
  - BBB+ if LogBB >= -1
  - BBB- if LogBB < -1
 
-### Contribution
+### Contributions
  - Modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset. The compounds whose structure could not be found and the compounds that were permanently charged were removed.
  - Modified Li et al. dataset. The compounds whose structure was the same and the compounds that were permanently charged were removed
 
@@ -155,5 +156,5 @@ Gained access to two great datasets and discovered important descriptors that I 
    - V with MW
  - Important comparisons in Table 2
  
-### Conclusion
+### Conclusions
 The study concluded that hydrogen-bonding properties such as hydrogen bonding acidity and basicity (pKa), the polar surface area (PSA) and the number of hydrogen bonding donors (NHD) and acceptors (NHA) played a huge part in modelling brain permeability.
