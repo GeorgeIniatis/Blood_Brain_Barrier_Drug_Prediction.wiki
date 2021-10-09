@@ -13,7 +13,7 @@ This is the first paper I read while researching the project topic. I learned ho
 ### Useful Information
 Multiple classification models have been built in the past by previous studies for the same purpose however they used small datasets that couldn't generalise effectively to other external datasets, since they didn't have access to them or they didn't exist at the time. Therefore these models are not suitable for high-throughput screening of new drugs.
 
-Shortcomings of models:
+Shortcomings of models: 
 - "Neural network model development requires higher computational time. This shortcoming can be rectified by removing each input variable node of the neural network and then observing its performance. Some regression-like methods are used to understand the specific connection weights related to input variables that can be removed without altering the performance."
 - "Training neural network models with many hidden layers may lead to overfitting which in turn causes poor performance in external test data sets. Additionally, this potential pitfall can be overcome by reducing the amount of training, using cross validation and introducing bootstrapping method. The bootstrapping method uses all the data to train the network and evaluate performance [20]. The use of external test/validation data sets is a fool-proof method to test for over-training or over-fitting."
 
@@ -123,12 +123,12 @@ Gained access to two great datasets and discovered important descriptors that I 
 - Small datasets lead to models not generalising 
 - Past models used up to 199 descriptors to train their models
 
-[Cruciani et al.](https://www.sciencedirect.com/science/article/pii/S0928098700001627) categorised compounds as:
+[Cruciani et al.](https://www.sciencedirect.com/science/article/pii/S0928098700001627) categorised compounds as: 
 - BBB+ if LogBB > 0.0
 - BBB is Uncertain if LogBB was between -0.3 and 0.0
 - BBB- if LogBB < -0.3
 
-[Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u) categorised compounds as:
+[Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u) categorised compounds as: 
 - BBB+ if LogBB >= -1
 - BBB- if LogBB < -1
 
