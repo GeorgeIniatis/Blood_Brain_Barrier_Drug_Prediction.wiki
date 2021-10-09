@@ -134,7 +134,7 @@ Gained access to two great datasets and discovered important descriptors that I 
 
 ### Contributions
  - Modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset. The compounds whose structure could not be found and the compounds that were permanently charged were removed.
- - Modified Li et al. dataset. The compounds whose structure was the same and the compounds that were permanently charged were removed
+ - Modified [Li's et al.](https://pubs.acs.org/doi/10.1021/ci050135u) dataset. The compounds whose structure was the same and the compounds that were permanently charged were removed
 
 ### Related Work
  - Pointed me to [Cruciani et al.](https://www.sciencedirect.com/science/article/pii/S0928098700001627) paper and dataset of 97 compounds
