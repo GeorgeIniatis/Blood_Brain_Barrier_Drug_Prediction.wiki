@@ -76,7 +76,7 @@ I learned about feature selection techniques, gained access to another database 
 - Classifiers can be trained using molecular descriptors, fingerprints of molecules and even the drug side effects
   
 ### Contribution
- - Use background information
+ - Useful background information
  - Creation of models with high accuracy
  - Highlight important of polar surface area
 
@@ -109,17 +109,46 @@ This study concluded that GA is a more robust approach than SFS in choosing the 
 ## [Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes](https://pubs.acs.org/doi/10.1021/ci600312d)
 
 ### Summary
+This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors were calculated which were then used to analyse a modified dataset based on [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d), by building a classification system based on those 19 descriptors?. The analysis revealed that hydrogen-bonding properties like the polar surface area (PSA) and the number of hydrogen bonding donors and acceptors played a huge part in modelling brain permeability. The accuracy for the model built was 90% for the training set and 95% for the testing set.
+
+
+
 
 ### Context
 
 ### Useful Information
+LogBB is a variable used to commonly express the extend of a drug passing through the BBB. Even though it is a very direct approach, the process needed to extract it is very expensive and time consuming and therefore not suitable for high throughput
+
+Cruciani et al categorised compounds as 
+BBB+ if LogBB > 0.0
+BBB Uncertain if LogBB was between -0.3 and 0.0
+BBB- if LogBB < -0.3
+
+Li et al categorised compounds as
+BBB+ if LogBB >= -1
+BBB- if LogBB < -1
+Dataset of 415 drugs
+
+Drug CNS activity implies BBB+ but the opposite cannot be said for CNS inactive drugs. Drugs that are CNS inactive can still cross into the brain
+
+
+
+Small datasets lead to models not generalising 
 
 ### Contribution
+Modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset. The compounds whose structure could not be found and the compounds that were permanently charged were removed.
+Modified Li et al dataset. The compounds whose structure was the same and the compounds that were permanently charged were removed
 
 ### Related Work
+Pointed me to Li et al paper and dataset of 415 compounds
+Cruciani et al
+Adenot and Lahana
+Pointed me to Algorithm Builder developed by PharmaAlgorithms which calculates molecular descriptors based on SMILES
 
 ### Methods
-
+Calculated 19 molecular descriptors based on the modified set and then using recursive partitioning and binomial-PLS for Structure Activity Relationships and QSAR analysis on the modified set
+Fragmentation scheme approach developed by PharmaAlgorithms, Inc also used based on the modified dataset 
+Used a 1:2 ratio for the training and testing sets using the Kennard-Stone method. "The Kennard-Stone method selects the test and training sets according to the compound descriptors, so that the test set occupies the same chemical space as the training set". 
 ### Outcomes
 
 ### Conclusions
