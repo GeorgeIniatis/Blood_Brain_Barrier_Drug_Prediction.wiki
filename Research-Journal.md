@@ -24,7 +24,7 @@ Shortcomings of models:
  - Identification of substructures (Table 13) that seem to influence brain permeability
  - Creation of superior consensus model
 
-### Related work
+### Related Work
  - Pointed me to [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) paper and dataset of 1692 compounds
 
 ### Methods
@@ -80,7 +80,7 @@ I learned about feature selection techniques, gained access to another database 
  - Creation of models with high accuracy
  - Highlight important of polar surface area
 
-### Related Works
+### Related Work
  - Pointed me to [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) paper and dataset 
  - Pointed me to [Burns' and Weaver's](https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/mathematical-model-for-prediction-of-drug-molecule-diffusion-across-the-bloodbrain-barrier/6E5CF40C8C811768DE26F72FA0EA6558) paper
 
@@ -107,3 +107,19 @@ I learned about feature selection techniques, gained access to another database 
 This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and discovered the importance of the polar surface area of drugs in BBB permeability. 
 
 ## [Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes](https://pubs.acs.org/doi/10.1021/ci600312d)
+
+### Summary
+
+### Context
+
+### Useful Information
+
+### Contribution
+
+### Related Work
+
+### Methods
+
+### Outcomes
+
+### Conclusions
