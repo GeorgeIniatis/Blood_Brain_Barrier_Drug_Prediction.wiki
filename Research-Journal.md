@@ -67,7 +67,7 @@ The highest overall accuracy without feature selection was 93.35%. This accuracy
 Finally the study discovered the importance of the polar surface area of drugs in BBB permeability
 
 ### Context
-I learned about feature selection techniques and discovered some important descriptors that I could make us of when building my model.
+I learned about feature selection techniques and discovered some important descriptors that I could make us of when training my models.
 
 ### Useful Information
 - Binary models generally have a better predictionary accuracy than Quantitative models
@@ -109,46 +109,51 @@ This study concluded that GA is a more robust approach than SFS in choosing the 
 ## [Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes](https://pubs.acs.org/doi/10.1021/ci600312d)
 
 ### Summary
-This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors were calculated which were then used to analyse a modified dataset based on [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d), by building models based on those 19 descriptors. The analysis revealed that hydrogen-bonding properties like Abraham descriptors(E,S,A,B,V), the polar surface area (PSA) and the number of hydrogen bonding donors and acceptors played a huge part in modelling brain permeability. The models built had an accuracy of roughly 90% for the training set and 95% for the testing set.
+This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors and a chain fragmentation scheme were calculated which were then used to build prediction models using binomial partial least square regression (PLS) and recursive partitioning (RP). The models used a subset of the 19 descriptors or the chain fragmentation scheme and were trained using a modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset and were tested on two different sets, the first one being a subset of the the modified Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset simulating the same chemical space and the second one being a modified [Li's et al.](https://pubs.acs.org/doi/10.1021/ci050135u) dataset simulating a different chemical space.
 
+The analysis revealed that hydrogen-bonding properties such as hydrogen bonding acidity and basicity (pKa), the polar surface area (PSA) and the number of hydrogen bonding donors (NHD) and acceptors (NHA) played a huge part in modelling brain permeability. The models built had an accuracy of roughly 90% for the training, 95% for the testing set within the same chemical space and 75% for the testing set with the different chemical space.
 
 ### Context
-Gained access to two datasets
+Gained access to two great datasets and discovered important descriptors that I could make us of when training my models.
 
 ### Useful Information
-LogBB is a variable used to commonly express the extend of a drug passing through the BBB. Even though it is a very direct approach, the process needed to extract it is very expensive and time consuming and therefore not suitable for high throughput
+ - LogBB is a variable used to commonly express the extend of a drug passing through the BBB. Even though it is a very direct approach, the process needed to extract it is very expensive and time consuming and therefore not suitable for high throughput.
+- Drug CNS activity implies BBB+ but the opposite cannot be said for CNS inactive drugs. Drugs that are CNS inactive can still cross into the brain
+- Small datasets lead to models not generalising 
+- Past models used up to 199 descriptors to train their models
 
-Cruciani et al categorised compounds as 
-BBB+ if LogBB > 0.0
-BBB Uncertain if LogBB was between -0.3 and 0.0
-BBB- if LogBB < -0.3
+[Cruciani et al.](https://www.sciencedirect.com/science/article/pii/S0928098700001627) categorised compounds as:
+ - BBB+ if LogBB > 0.0
+ - BBB is Uncertain if LogBB was between -0.3 and 0.0
+ - BBB- if LogBB < -0.3
 
-Li et al categorised compounds as
-BBB+ if LogBB >= -1
-BBB- if LogBB < -1
-Dataset of 415 drugs
-
-Drug CNS activity implies BBB+ but the opposite cannot be said for CNS inactive drugs. Drugs that are CNS inactive can still cross into the brain
-
-
-
-Small datasets lead to models not generalising 
+[Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u) categorised compounds as:
+ - BBB+ if LogBB >= -1
+ - BBB- if LogBB < -1
 
 ### Contribution
-Modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset. The compounds whose structure could not be found and the compounds that were permanently charged were removed.
-Modified Li et al dataset. The compounds whose structure was the same and the compounds that were permanently charged were removed
+ - Modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset. The compounds whose structure could not be found and the compounds that were permanently charged were removed.
+ - Modified Li et al. dataset. The compounds whose structure was the same and the compounds that were permanently charged were removed
 
 ### Related Work
-Pointed me to Li et al paper and dataset of 415 compounds
-Cruciani et al
-Adenot and Lahana
-Pointed me to Algorithm Builder developed by PharmaAlgorithms which calculates molecular descriptors based on SMILES
+ - Pointed me to [Cruciani et al.](https://www.sciencedirect.com/science/article/pii/S0928098700001627) paper and dataset of 97 compounds
+ - Pointed me to [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u) paper and dataset of 415 compounds
+ - Pointed me to Algorithm Builder developed by PharmaAlgorithms which calculates molecular descriptors based on SMILES
 
 ### Methods
-Calculated 19 molecular descriptors based on the compounds of the modified set and then used recursive partitioning and binomial-PLS for Structure Activity Relationships to make predictions
-Fragmentation scheme approach developed by PharmaAlgorithms, Inc also used based on the modified dataset to make predictions
-Used a 1:2 ratio for the training and testing sets using the Kennard-Stone method. "The Kennard-Stone method selects the test and training sets according to the compound descriptors, so that the test set occupies the same chemical space as the training set". 
-### Outcomes
+ - Calculated 19 molecular descriptors, Abraham and Hydrogen-Bonding (Have a look at Table 1) 
+ - Using a subset of the descriptors RC and binomial PLS models were trained
+ - Fragmentation scheme approach developed by PharmaAlgorithms, Inc also used to train PLS models (No.12 and 17 in Table 2)
+ - Used a 2:1 ratio for the sets, taken from the modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) using the Kennard-Stone method. "The Kennard-Stone method selects the test and training sets according to the compound descriptors, so that the test set occupies the same chemical space as the training set". 
 
+### Outcomes
+ - Correlation study was conducted to see which descriptors were correlated
+   - A with NHD and PCA
+   - B with NHA and PCA
+   - S with NHA
+   - PSA with NHD, NHA, A and B
+   - V with MW
+ - Important comparisons in Table 2
+ 
 ### Conclusions
-The study revealed that hydrogen-bonding properties like Abraham descriptors(E,S,A,B,V), the polar surface area (PSA) and the number of hydrogen bonding donors and acceptors played a huge part in modelling brain permeability.
+The study concluded that hydrogen-bonding properties such as hydrogen bonding acidity and basicity (pKa), the polar surface area (PSA) and the number of hydrogen bonding donors (NHD) and acceptors (NHA) played a huge part in modelling brain permeability.
