@@ -67,7 +67,7 @@ The highest overall accuracy without feature selection was 93.35%. This accuracy
 Finally the study discovered the importance of the polar surface area of drugs in BBB permeability
 
 ### Context
-I learned about feature selection techniques, gained access to another database and discovered some important descriptors that I could make us of when building my model.
+I learned about feature selection techniques and discovered some important descriptors that I could make us of when building my model.
 
 ### Useful Information
 - Binary models generally have a better predictionary accuracy than Quantitative models
@@ -104,17 +104,16 @@ I learned about feature selection techniques, gained access to another database 
  - The best classifiers after descriptor selection by GA were QDA and SVM with Polynomial kernel
 
 ### Conclusion
-This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and discovered the importance of the polar surface area of drugs in BBB permeability. 
+This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and reiterated the importance of the polar surface area of drugs in BBB permeability. 
 
 ## [Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes](https://pubs.acs.org/doi/10.1021/ci600312d)
 
 ### Summary
-This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors were calculated which were then used to analyse a modified dataset based on [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d), by building a classification system based on those 19 descriptors?. The analysis revealed that hydrogen-bonding properties like the polar surface area (PSA) and the number of hydrogen bonding donors and acceptors played a huge part in modelling brain permeability. The accuracy for the model built was 90% for the training set and 95% for the testing set.
-
-
+This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors were calculated which were then used to analyse a modified dataset based on [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d), by building models based on those 19 descriptors. The analysis revealed that hydrogen-bonding properties like Abraham descriptors(E,S,A,B,V), the polar surface area (PSA) and the number of hydrogen bonding donors and acceptors played a huge part in modelling brain permeability. The models built had an accuracy of roughly 90% for the training set and 95% for the testing set.
 
 
 ### Context
+Gained access to two datasets
 
 ### Useful Information
 LogBB is a variable used to commonly express the extend of a drug passing through the BBB. Even though it is a very direct approach, the process needed to extract it is very expensive and time consuming and therefore not suitable for high throughput
@@ -146,9 +145,10 @@ Adenot and Lahana
 Pointed me to Algorithm Builder developed by PharmaAlgorithms which calculates molecular descriptors based on SMILES
 
 ### Methods
-Calculated 19 molecular descriptors based on the modified set and then using recursive partitioning and binomial-PLS for Structure Activity Relationships and QSAR analysis on the modified set
-Fragmentation scheme approach developed by PharmaAlgorithms, Inc also used based on the modified dataset 
+Calculated 19 molecular descriptors based on the compounds of the modified set and then used recursive partitioning and binomial-PLS for Structure Activity Relationships to make predictions
+Fragmentation scheme approach developed by PharmaAlgorithms, Inc also used based on the modified dataset to make predictions
 Used a 1:2 ratio for the training and testing sets using the Kennard-Stone method. "The Kennard-Stone method selects the test and training sets according to the compound descriptors, so that the test set occupies the same chemical space as the training set". 
 ### Outcomes
 
 ### Conclusions
+The study revealed that hydrogen-bonding properties like Abraham descriptors(E,S,A,B,V), the polar surface area (PSA) and the number of hydrogen bonding donors and acceptors played a huge part in modelling brain permeability.
