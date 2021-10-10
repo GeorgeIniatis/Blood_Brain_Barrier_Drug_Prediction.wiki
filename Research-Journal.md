@@ -61,7 +61,7 @@ This study created a superior consensus model using a new curated dataset that c
 ## [A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach](https://www.researchsquare.com/article/rs-29117/v1)
 
 ### Summary
-This study aimed to produce improved models to predict the BBB permeability of drugs through the use of sequential feature selection (SFS) and genetic algorithms (GA). These algorithms select the most relevant descriptors and therefore should improve the predictive ability of the models. Six different classifiers were initially trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 8 molecular descriptors ,again taken from the same study, and would act as the baseline for the study. Then SFS and GA were performed independently and the same classifiers were trained again using the subset of descriptors chosen by each algorithm and compared with the baseline. 
+This study aimed to produce improved models to predict the BBB permeability of drugs through the use of sequential feature selection (SFS) and genetic algorithms (GA). These algorithms select the most relevant descriptors and therefore should improve the predictive ability of the models. Six different classifiers were initially trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 19 molecular descriptors ,again taken from the same study, and would act as the baseline for the study. Then SFS and GA were performed independently and the same classifiers were trained again using the subset of descriptors chosen by each algorithm and compared with the baseline. 
 
 The highest overall accuracy without feature selection was 93.35%. This accuracy increased with sequential feature selection and genetic algorithms on multiple classifiers. The highest accuracy 96.23% was obtained after performing the genetic algorithms on the feature vector. Genetic algorithms with fitness function based on the performance of a support vector machine (SVM) led to an increase in accuracy of all the classifiers unlike sequential feature selection which led the study to conclude that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors for brain permeability.
 
@@ -166,8 +166,18 @@ The study concluded that hydrogen-bonding properties such as hydrogen bonding ac
 ## [Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
 
 ### Summary
+This study aimed to produce models to predict BBB permeability of drugs and compounds making use of their well recorded side effects and indications. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications as features to train SVM models with polynomial kernels.
+
+The models trained had an accuracy of 76%, AUC 0.739 and F1 score (Macro Weighted) of 0.760 with Monte Carlo cross validation on the training set?
+The models trained had an accuracy of 68.3%, AUC 0.692 and F1 score (Macro Weighted) of 0.676 with Monte Carlo cross validation on the independent testing set
+
+When both side effects and indications were available and combined the models achieved significantly better performance than chemical feature based approaches
+Accuracy of 85.5% vs 72.9%
+AUC of 0.854 vs 0.733
+F1 score of 0.854 vs 0.725
 
 ### Context
+Presented a new interesting approach
 
 ### Useful Information
 
@@ -178,5 +188,6 @@ The study concluded that hydrogen-bonding properties such as hydrogen bonding ac
 ### Methods
 
 ### Outcomes
+[GitHub Link](https://github.com/bioinformatics-gao/CASE-BBB-prediction-Data)
 
 ### Conclusions
