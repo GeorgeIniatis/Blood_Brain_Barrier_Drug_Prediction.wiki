@@ -166,7 +166,7 @@ The study concluded that hydrogen-bonding properties such as hydrogen bonding ac
 ## [Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
 
 ### Summary
-This study aimed to produce models to predict BBB permeability of drugs and compounds making use of their well recorded side effects and indications, instead of their chemical structure. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications, using the SIDER database, and mapped them to 43 subgroups, to train SVM models with multiple kernels (Polynomial, Normalised-Polynomial, Radial Basis Function). The model with the polynomial kernel had the best performance.
+This study aimed to produce models to predict BBB permeability of drugs and compounds by using their well recorded side effects and indications, instead of their chemical structures. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications, using the SIDER database, and mapped them to 43 subgroups, to train SVM models with multiple kernels (Polynomial, Normalised-Polynomial, Radial Basis Function). The model with the polynomial kernel had the best performance.
 
 When both chemical features and clinical phenotypes(side effects and indications) were available and combined the model achieved significantly better performance than solely chemical feature based approaches. 
 
