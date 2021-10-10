@@ -36,3 +36,8 @@ Supervisor: Dr. Jake Lever
 ### 9 Oct 2021
 * *3 hours* Literature review
 
+### 10 Oct 2021
+* *3.5 hours* Literature review
+
+
+
