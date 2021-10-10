@@ -175,7 +175,7 @@ Presented a new interesting approach, the usage of drug side effects and indicat
 
 ### Useful Information
  - BBB prevents 98% of external compounds from entering the brain
- - Models using chemical descriptors only generally work for small compounds/drugs that use passive diffusion to pass the BBB
+ - Models using chemical descriptors only, generally work for small compounds/drugs that use passive diffusion to pass the BBB
  - Many molecules such as glucose and insulin use other methods to pass the BBB which are hard to be described by chemical features
 
 ### Contributions
