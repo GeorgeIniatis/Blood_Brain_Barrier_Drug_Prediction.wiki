@@ -166,24 +166,30 @@ The study concluded that hydrogen-bonding properties such as hydrogen bonding ac
 ## [Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
 
 ### Summary
-This study aimed to produce models to predict BBB permeability of drugs and compounds making use of their well recorded side effects and indications. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications as features to train SVM models with polynomial kernels.
+This study aimed to produce models to predict BBB permeability of drugs and compounds making use of their well recorded side effects and indications. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications as features, using the SIDER database, to train SVM models with multiple kernels (Polynomial, Normalised-Polynomial, Radial Basis Function). The model with the polynomial kernel had the best performance.
 
-The models trained had an accuracy of 76%, AUC 0.739 and F1 score (Macro Weighted) of 0.760 with Monte Carlo cross validation on the training set?
-The models trained had an accuracy of 68.3%, AUC 0.692 and F1 score (Macro Weighted) of 0.676 with Monte Carlo cross validation on the independent testing set
+The models trained had an accuracy of 76%, AUC 0.739 and F1 score (Macro Weighted) of 0.760 with Monte Carlo cross validation on the training set
+The models trained had an accuracy of 68.3%, AUC 0.692 and F1 score (Macro Weighted) of 0.676 on the independent testing set
 
-When both side effects and indications were available and combined the models achieved significantly better performance than chemical feature based approaches
+When both chemical features and clinical phenotypes(side effects and indications) were available and combined the model achieved significantly better performance than solely chemical feature based approaches.
 Accuracy of 85.5% vs 72.9%
 AUC of 0.854 vs 0.733
 F1 score of 0.854 vs 0.725
 
 ### Context
-Presented a new interesting approach
+Presented a new interesting approach, the usage of drug side effects and indications, that I could make us of when training my models.
 
 ### Useful Information
+BBB prevents 98% of external compounds from entering the brain
+Models using chemical descriptors only generally work for small compounds/drugs that use passive diffusion to pass the BBB
+Many molecules such as glucose and insulin use other methods to pass the BBB which are hard to be described by chemical features
+
 
 ### Contributions
+New novel approach for BBB prediction
 
 ### Related Work
+Pointed me to the SIDER database
 
 ### Methods
 
