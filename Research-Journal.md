@@ -161,3 +161,22 @@ Gained access to two great datasets and discovered important descriptors that I 
  
 ### Conclusions
 The study concluded that hydrogen-bonding properties such as hydrogen bonding acidity and basicity (pKa), the polar surface area (PSA) and the number of hydrogen bonding donors (NHD) and acceptors (NHA) played a huge part in modelling brain permeability.
+
+
+### [Characteristics of compounds that cross the blood-brain barrier](https://bmcneurol.biomedcentral.com/articles/10.1186/1471-2377-9-S1-S3)
+
+## Summary
+
+## Context
+
+## Useful Information
+
+## Contributions
+
+## Related Work
+
+## Methods
+
+## Outcomes
+
+## Conclusions
