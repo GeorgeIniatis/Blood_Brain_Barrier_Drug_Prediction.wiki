@@ -168,12 +168,7 @@ The study concluded that hydrogen-bonding properties such as hydrogen bonding ac
 ### Summary
 This study aimed to produce models to predict BBB permeability of drugs and compounds making use of their well recorded side effects and indications, instead of their chemical structure. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications, using the SIDER database, and mapped them to 43 subgroups, to train SVM models with multiple kernels (Polynomial, Normalised-Polynomial, Radial Basis Function). The model with the polynomial kernel had the best performance.
 
-The chosen model had an accuracy of 76%, AUC 0.739 and F1 score (Macro Weighted) of 0.760 with Monte Carlo cross validation on the training set.
-The chosen model had an accuracy of 68.3%, AUC 0.692 and F1 score (Macro Weighted) of 0.676 on the independent testing set.
-
-When both chemical features and clinical phenotypes(side effects and indications) were available and combined the model achieved significantly better performance than solely chemical feature based approaches. Accuracy of 85.5% vs 72.9%, AUC of 0.854 vs 0.733, F1 score of 0.854 vs 0.725.
-
-Finally the study used the chosen model to make predictions on the SIDER database, after removing the drugs from the training set and the independent testing set and extracting their side effects and indications. 
+When both chemical features and clinical phenotypes(side effects and indications) were available and combined the model achieved significantly better performance than solely chemical feature based approaches. 
 
 ### Context
 Presented a new interesting approach, the usage of drug side effects and indications, that I could make us of when training my models.
@@ -196,10 +191,10 @@ New novel approach for BBB prediction
  - Their performances were compared (See Table 4 of Supplementary Data. Note: Only Side Effects were used for predictions) and the SVM model with the polynomial kernel was proven to have the best performance 
  - The model was trained on the training set, using the side effects, indications, and side effects and indications combined, as features and its performance was evaluated again using Montel Carlo cross validation (See Table 1 of Paper)
  - The trained model was applied to the independent training set. (See Table 3 in Paper for results)
- - Another model was trained on Doniger et al. dataset, using clinical phenotypes, chemical descriptors, and clinical phenotypes and chemical descriptors combined, and its performance was evaluated again using cross validation. (See Table 3 in paper for results)
+ - Another model was trained on the testing set, using clinical phenotypes, chemical descriptors, and clinical phenotypes and chemical descriptors combined, and its performance was evaluated again using cross validation. (See Table 4 of Paper)
  - The SVM model with the polynomial kernel was then used to make predictions on the SIDER database, after removing the drugs from the training set and the independent testing set and extracting their side effects and indications. (See Table 6 of Supplementary Data) 
 
-[GitHub Link](https://github.com/bioinformatics-gao/CASE-BBB-prediction-Data)
+[GitHub Link for Implementation](https://github.com/bioinformatics-gao/CASE-BBB-prediction-Data)
 
 ### Conclusions
-The study concluded that brain permeability can be predicted by creating models that user drug side effects and indications as features.
+The study concluded that brain permeability can be predicted by creating models that use drug side effects and indications as features and that these models can be further improved by integrating the chemical structure of drugs as additional features.
