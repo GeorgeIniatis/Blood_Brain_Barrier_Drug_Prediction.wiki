@@ -200,3 +200,20 @@ New novel approach for BBB prediction
 The study concluded that brain permeability can be predicted by creating models that use drug side effects and indications as features and that these models can be further improved by integrating the chemical structure of drugs as additional features.
 
 ## [A Mathematical Model for Prediction of Drug Molecule Diffusion Across the Blood-Brain Barrier](https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/mathematical-model-for-prediction-of-drug-molecule-diffusion-across-the-bloodbrain-barrier/6E5CF40C8C811768DE26F72FA0EA6558#)
+
+### Summary
+This study aimed to produce a model to predict the ability of drugs to enter the brain.
+
+### Context
+
+### Useful Information
+
+### Contributions
+
+### Related Work
+
+### Methods
+
+### Outcomes
+
+### Conclusions
