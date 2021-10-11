@@ -199,14 +199,19 @@ New novel approach for BBB prediction
 ### Conclusions
 The study concluded that brain permeability can be predicted by creating models that use drug side effects and indications as features and that these models can be further improved by integrating the chemical structure of drugs as additional features.
 
-## [A Mathematical Model for Prediction of Drug Molecule Diffusion Across the Blood-Brain Barrier](https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/mathematical-model-for-prediction-of-drug-molecule-diffusion-across-the-bloodbrain-barrier/6E5CF40C8C811768DE26F72FA0EA6558#)
+## [QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0)
 
 ### Summary
-This study aimed to produce a model to predict the ability of drugs to enter the brain.
+This study aimed to develop QSAR models to predict BBB permeability.
+
+
 
 ### Context
 
 ### Useful Information
+The ability of a drug or compound to enter the brain can be estimated by measure the brain-to-blood concentration ratio (BB). This is defined as the ratio of the drug concentration in brain tissue to the drug concentration in blood
+Models often try to predict logBB using chemical descriptors
+
 
 ### Contributions
 
