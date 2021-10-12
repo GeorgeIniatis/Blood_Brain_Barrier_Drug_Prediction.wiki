@@ -202,23 +202,19 @@ The study concluded that brain permeability can be predicted by creating models 
 ## [Zhang et al. (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0)
 
 ### Summary
-This study aimed to develop QSAR models to predict BBB permeability. Support Vector Machines (SVM) and k-Nearest-Neighbour (kNN) models were trained using a training set of 144 compounds and all 6 combinations of 3 collections of descriptors (MolconnZ, MOE, Dragon). Models were evaluated on 3 external sets and a consensus model was built at the end.
-
-Talk about applicability domain and how it increased accuracy 
-
-
+This study aimed to develop QSAR models to predict BBB permeability. Support Vector Machines (SVM) and k-Nearest-Neighbour (kNN) models were trained using a training set of 144 compounds and all 6 combinations of 3 collections of descriptors (MolconnZ, MOE, Dragon). The models were evaluated on 3 external sets and a consensus model was built at the end from all statistically significant models.
 
 ### Context
+Gained access to three great datasets and discovered important descriptors that I could make us of when training my models.
 
 ### Useful Information
  - The ability of a drug or compound to enter the brain can be estimated by measure the brain-to-blood concentration ratio (BB). This is defined as the ratio of the drug concentration in brain tissue to the drug concentration in blood
  - Models often try to predict logBB using chemical descriptors
-
+ - Uneven distribution of BBB+/- compounds and drugs could introduce biases into our prediction models
 
 ### Contributions
-- 3 Unique, curated and interesting datasets
-
-### Related Work
+ - 3 Unique, curated and interesting datasets
+ - Discovered some important descriptors 
 
 ### Methods
  - 3 Datasets were used
@@ -233,11 +229,10 @@ Talk about applicability domain and how it increased accuracy
  - 3 SVM and 3 kNN models were built. 6 combinations of 3 collections of descriptors (MolconnZ, MOE, Dragon). (See Table 3 of Paper)
  - Application of Applicability Domain (AD) increased the performance of the models
 
-
-
-
-
-
 ### Outcomes
+ - Top 10 descriptors with their frequencies from each type/category of descriptors (See Table 4 of Paper)
+ - Polar surface area (PSA) , Octanol/Water partition coefficient (logP) and the number of hydrogen bond donors and acceptor atoms dominated were found to dominate the models
+ - E-state indices and VSA descriptors were also found to be important
 
 ### Conclusions
+The study compiled the largest dataset of diverse organic compounds with their logBB values, for its time, and proved that a BBB permeability consensus model can have high predictive performance in detecting drug's or compounds' ability to enter the brain. It also discovered important chemical descriptors that seem to play an important role in BBB permeability.
