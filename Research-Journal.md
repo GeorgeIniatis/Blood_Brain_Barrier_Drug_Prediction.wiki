@@ -1,4 +1,4 @@
-## [A classification model for blood brain barrier penetration](https://www.sciencedirect.com/science/article/pii/S1093326319303547)
+## [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547)
 
 ### Summary
 This study aimed to produce improved models to predict the BBB permeability of drugs since traditional methods are time consuming and expensive. It used a dataset of 605 compounds with 2 classification thresholds using the Brain/Plasma ratio. The B/P ratio is the most appropriate method to determine the extent of brain penetration when analysing brain pharmacokinetics (Threshold-1: Brain/Plasma ≥ 0.6 as BBB+ and Brain/Plasma < 0.6 as BBB- and Threshold-2: Brain/Plasma > 0.6 as BBB+ and Brain/Plasma<0.3 as BBB-). The dataset was curated to remove duplicates, inorganic material, mixtures and compounds with both BBB+ and BBB- natures. It was then divided into training and testing sets in a 4:1 ratio although the sets varied a bit for the 2 thresholds and multiple classification models were trained. 
