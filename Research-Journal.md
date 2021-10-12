@@ -229,9 +229,9 @@ Talk about applicability domain and how it increased accuracy
  - The training set was divided into multiple internal training and test sets using the sphere-exclusion algorithm (Similar to cross validation?). Then the models were trained on the training sets and validated on the test sets. 
  - The statistical significance of the models created was evaluated using multiple parameters (See Validation of QSAR Models of the Paper. P.1906) 
  - Y-Scrambling was used to test the robustness of the models
- - The models were also evaluated using the 3 external testing sets
-   - External Validation Set 1. Subset of the 
+ - The models were also evaluated using the 3 external validation sets
  - 3 SVM and 3 kNN models were built. 6 combinations of 3 collections of descriptors (MolconnZ, MOE, Dragon). (See Table 3 of Paper)
+ - Application of Applicability Domain (AD) increased the performance of the models
 
 
 
