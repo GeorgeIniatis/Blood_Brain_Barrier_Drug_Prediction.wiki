@@ -107,8 +107,8 @@ I learned about feature selection techniques and discovered some important descr
 ### Conclusions
 This study concluded that GA is a more robust approach than SFS in choosing the most relevant molecular drug descriptors and reiterated the importance of the polar surface area of drugs in BBB permeability. 
 
-## [Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes](https://pubs.acs.org/doi/10.1021/ci600312d)
 
+## [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)](https://pubs.acs.org/doi/10.1021/ci600312d)
 
 ### Summary
 This study aimed to reduce the high number of descriptors needed to train classification models for brain permeability. Using Algorithm Builder and fragmentation schemes, 19 molecular descriptors and a chain fragmentation scheme were calculated which were then used to build prediction models using binomial partial least square regression (PLS) and recursive partitioning (RP). The models used a subset of the 19 descriptors or the chain fragmentation scheme and were trained using a modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset and were tested on two different sets, the first one being a subset of the the modified [Adenot's and Lahana's](https://pubs.acs.org/doi/10.1021/ci034205d) dataset simulating the same chemical space and the second one being a modified [Li's et al.](https://pubs.acs.org/doi/10.1021/ci050135u) dataset simulating a different chemical space.
@@ -163,7 +163,7 @@ Gained access to two great datasets and discovered important descriptors that I 
 The study concluded that hydrogen-bonding properties such as hydrogen bonding acidity and basicity (pKa), the polar surface area (PSA) and the number of hydrogen bonding donors (NHD) and acceptors (NHA) played a huge part in modelling brain permeability.
 
 
-## [Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
+## [Gao et al. (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
 
 ### Summary
 This study aimed to produce models to predict BBB permeability of drugs and compounds by using their well recorded side effects and indications, instead of their chemical structures. It used a training dataset of 213 drugs with known BBB and extracted their side effects and indications, using the SIDER database, and mapped them to 43 subgroups, to train SVM models with multiple kernels (Polynomial, Normalised-Polynomial, Radial Basis Function). The model with the polynomial kernel had the best performance.
@@ -199,7 +199,7 @@ New novel approach for BBB prediction
 ### Conclusions
 The study concluded that brain permeability can be predicted by creating models that use drug side effects and indications as features and that these models can be further improved by integrating the chemical structure of drugs as additional features.
 
-## [QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0)
+## [Zhang et al. (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0)
 
 ### Summary
 This study aimed to develop QSAR models to predict BBB permeability.
