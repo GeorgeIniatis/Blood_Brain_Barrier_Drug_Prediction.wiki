@@ -58,7 +58,7 @@ Shortcomings of models:
 This study created a superior consensus model using a new curated dataset that can be used in the early screening for brain permeability and discovered a list of corroborated substructures that were more prevalent in BBB+ compounds and drugs.
 
 
-## [A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach](https://www.researchsquare.com/article/rs-29117/v1)
+## [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
 
 ### Summary
 This study aimed to produce improved models to predict the BBB permeability of drugs through the use of sequential feature selection (SFS) and genetic algorithms (GA). These algorithms select the most relevant descriptors and therefore should improve the predictive ability of the models. Six different classifiers were initially trained on the [Zhao's et al.](https://pubs.acs.org/doi/10.1021/ci600312d) dataset using a subset of 19 molecular descriptors ,again taken from the same study, and would act as the baseline for the study. Then SFS and GA were performed independently and the same classifiers were trained again using the subset of descriptors chosen by each algorithm and compared with the baseline. 
