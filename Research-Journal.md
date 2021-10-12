@@ -202,22 +202,41 @@ The study concluded that brain permeability can be predicted by creating models 
 ## [Zhang et al. (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0)
 
 ### Summary
-This study aimed to develop QSAR models to predict BBB permeability.
+This study aimed to develop QSAR models to predict BBB permeability. Support Vector Machines (SVM) and k-Nearest-Neighbour (kNN) models were trained using a training set of 144 compounds and all 6 combinations of 3 collections of descriptors (MolconnZ, MOE, Dragon). Models were evaluated on 3 external sets and a consensus model was built at the end.
+
+Talk about applicability domain and how it increased accuracy 
 
 
 
 ### Context
 
 ### Useful Information
-The ability of a drug or compound to enter the brain can be estimated by measure the brain-to-blood concentration ratio (BB). This is defined as the ratio of the drug concentration in brain tissue to the drug concentration in blood
-Models often try to predict logBB using chemical descriptors
+ - The ability of a drug or compound to enter the brain can be estimated by measure the brain-to-blood concentration ratio (BB). This is defined as the ratio of the drug concentration in brain tissue to the drug concentration in blood
+ - Models often try to predict logBB using chemical descriptors
 
 
 ### Contributions
+- 3 Unique, curated and interesting datasets
 
 ### Related Work
 
 ### Methods
+ - 3 Datasets were used
+   - Dataset 1 was compiled from various sources and included logBB values. It was split into the Training set (144 Compounds) and the External Validation Set 1 (15 Compounds)
+   - Dataset 2 was used as the External Validation Set 2 and it included the BBB permeability of 99 drugs
+   - Dataset 3 was used as the External Validation Set 3 and it included the BBB permeability of 267 organic compounds
+   - Any duplicates and inorganic compounds found in the external datasets were removed
+ - The training set was divided into multiple internal training and test sets using the sphere-exclusion algorithm (Similar to cross validation?). Then the models were trained on the training sets and validated on the test sets. 
+ - The statistical significance of the models created was evaluated using multiple parameters (See Validation of QSAR Models of the Paper. P.1906) 
+ - Y-Scrambling was used to test the robustness of the models
+ - The models were also evaluated using the 3 external testing sets
+   - External Validation Set 1. Subset of the 
+ - 3 SVM and 3 kNN models were built. 6 combinations of 3 collections of descriptors (MolconnZ, MOE, Dragon). (See Table 3 of Paper)
+
+
+
+
+
 
 ### Outcomes
 
