@@ -46,6 +46,7 @@ Supervisor: Dr. Jake Lever
 
 ### 12 Oct 2021
 * *2 hours* Literature review
+* *1 hour* Dataset exploration. Noticed some abnormalities when comparing data with PubChem database
 
 
 
