@@ -4,7 +4,7 @@ This meeting mainly focussed on Q/A
 
 Q: Many datasets use different thresholds for logBB and therefore to define BBB permeability. Should I just choose one and stick to it?
 
-- A threshold used by other papers will be used. Could provide some interesting discussion in the dissertation.
+- A threshold used by other papers will be used. Could lead to some interesting discussion in the dissertation.
 
 - Led to a discussion about the nature of the problem itself and what strategy should be followed. It was agreed with the supervisor to first focus on creating a model using binary classification and then maybe going for regression. This is again something that could be discussed in the dissertation.
 
@@ -14,8 +14,8 @@ Q: While doing some dataset exploration I used PubChem to compare some of the de
 
 Q: I read an interesting paper discussing the idea of having as descriptors the drug/compound side effects. Would it be something interesting to follow and try to implement?
 
- - The supervisor agreed that this is an interesting idea that could be followed and would definitely lead to some interesting results
- - The side effects would be available for only some of the drugs
+ - The supervisor agreed that this is an interesting idea that could be followed and would definitely lead to some good results
+ - The side effects would be available for only some of the drugs and possible none of the compounds
  - The supervisor pointed me to another database called FAERS
  - We could either use FAERS or SIDER to get the side effects of drugs. Decision will be made when appropriate
 
