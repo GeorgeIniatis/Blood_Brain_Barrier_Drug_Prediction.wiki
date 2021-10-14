@@ -33,3 +33,7 @@ Some important comments were made
  - Have a look at RDKit and PubChem API
  - Have a look at Automated Google Searches
 
+## Update
+There seem to be some debate on what an actual hydrogen bond acceptor is and how to calculate their number, which would explain the irregularities found. 
+Something that could be discussed in the dissertation.
+
