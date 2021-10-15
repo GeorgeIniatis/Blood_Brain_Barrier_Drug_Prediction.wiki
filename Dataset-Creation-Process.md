@@ -3,7 +3,7 @@
  - Use the same descriptors as in the [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
    - Which means removing any other descriptors used in the datasets
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Compound CID, Name and Synonyms for all compounds. These should make the lives easier for anyone using the dataset in the future. 
- - Recalculate BBB permeability as 1 for BBB+ and BBB- using the thresholds suggested by (Li et al.)[https://pubs.acs.org/doi/10.1021/ci050135u].
+ - Recalculate BBB permeability as 1 for BBB+ and BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
    - BBB+ if LogBB >= -1
    - BBB- if LogBB < -1
 
