@@ -48,10 +48,12 @@ Supervisor: Dr. Jake Lever
 * *2 hours* Literature review
 * *1.5 hours* Dataset exploration. Noticed some abnormalities when comparing data with PubChem database
 
-### 13 Oct 2021
+### 14 Oct 2021
 * *0.5 hour* Meeting with supervisor
 * *0.5 hour* Writing meeting minutes and plan of action
 
+### 15 Oct 2021
+* *2 hours* Setting up PyCharm and fixing errors
 
 
 
