@@ -56,5 +56,8 @@ Supervisor: Dr. Jake Lever
 * *2 hours* Setting up PyCharm and fixing errors
 * *3.5 hours* Writing some code and getting familiar with [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest)
 
+### 16 Oct 2021
+* *2.5 hours* Some debugging
+
 
 
