@@ -63,5 +63,6 @@ Supervisor: Dr. Jake Lever
 ### 17 Oct 2021
 * *0.5 hour* Writing some code to use POST requests for SMILES with special characters
 * *0.5 hour* Code refactoring
+* *1 hour* Getting familiar with RDKit and setting up Anaconda Environment
 
 
