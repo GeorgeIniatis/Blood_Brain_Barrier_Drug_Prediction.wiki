@@ -11,11 +11,13 @@
 ## Process
 - Started with the [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset 
    - Removed all columns except SMILES, Name, LogBB, Class
-   - Added some new columns: Name_Found, Compound_CID, MW, PSA, logP, NHD, NHA, pka(Acid), pka(Base), NRB, Synonyms
+   - Cleared Name column to repopulate
+   - Added some new columns: Compound_CID, MW, PSA, logP, NHD, NHA, pka(Acid), pka(Base), NRB, Synonyms
    - Recalculated BBB permeability
    - Retrieved Compound CID, Synonyms and Name(Basically the first synonym) using the PubChem API
 
 ## Problems Encountered
- - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. Will try using POST requests to the PubChem API as suggested
+ - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
+   - Solved using POST requests to the PubChem API as suggested by the documentation
 
 
