@@ -15,7 +15,8 @@
    - Added some new columns: Compound_CID, MW, PSA, logP, NHD, NHA, pka(Acid), pka(Base), NRB, Synonyms
    - Recalculated BBB permeability
    - Retrieved Compound CID, Synonyms and Name(Basically the first synonym) using the PubChem API
-   - Removed any unknown compounds (CID could not be found)
+   - Removed 28 unknown compounds (CID could not be found)
+   - We were left with 577 compounds
 
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
