@@ -15,4 +15,7 @@
    - Recalculated BBB permeability
    - Retrieved Compound CID, Synonyms and Name(Basically the first synonym) using the PubChem API
 
+## Problems Encountered
+ - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. Will try using POST requests to the PubChem API as suggested
+
 
