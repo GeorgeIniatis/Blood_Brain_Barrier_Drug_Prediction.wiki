@@ -58,7 +58,10 @@ Supervisor: Dr. Jake Lever
 
 ### 16 Oct 2021
 * *2.5 hours* Some debugging and refactoring of the code
-* *0.5 hour* Manually searching some compounds that couldn't be searched by the code
+* *0.5 hour* Manually searching some compounds that couldn't be searched by the code. Led to me figuring out the special characters problem
+
+### 17 Oct 2021
+* *0.5 hour* Writing some code to use POST requests for SMILES with special characters
 
 
 
