@@ -66,3 +66,8 @@ Supervisor: Dr. Jake Lever
 * *1 hour* Getting familiar with RDKit and setting up Anaconda Environment
 * *0.5 hour* Looking at SIDER database
 
+## Week 5
+
+### 18 Oct 2021
+* *0.5 hour* Writing some code to use GET requests to populate chemical descriptors
+* *0.5 hour* Code refactoring and some brainstorming on how to use SIDER database
