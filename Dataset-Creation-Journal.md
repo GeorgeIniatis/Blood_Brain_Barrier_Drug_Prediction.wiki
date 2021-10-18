@@ -11,7 +11,7 @@
 - Started with the [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset 
    - Removed all columns except SMILES, Name, LogBB, Class
    - Cleared Name column to repopulate
-   - Added some new columns: PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms, SIDER_CID, Side_Effects
+   - Added some new columns: PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB, Synonyms, SIDER_CID, Side_Effects
    - Recalculated BBB permeability
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
    - Removed 28 unknown compounds (CID could not be found)
