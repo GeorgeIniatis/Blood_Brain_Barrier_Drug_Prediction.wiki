@@ -1,7 +1,7 @@
 ## Plan
  - Use all available datasets and augment them where necessary, calculating descriptors/etc
  - Use a subset of descriptors as in the [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
-   - Which means essentially keeping only the SMILES format and logBB 
+   - Which means essentially keeping only the SMILES format and logBB from the different datasets found
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
  - Recalculate BBB permeability as 1 for BBB+ and BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
    - BBB+ if LogBB >= -1
