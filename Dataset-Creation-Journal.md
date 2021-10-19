@@ -19,6 +19,12 @@
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
    - Removed 28 unknown compounds (CID could not be found)
    - We were left with 577 compounds
+- Added on top of it the [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)] dataset
+   - Took the SMILES and BBB-Crossing columns
+   - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
+   - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
+   
+
 
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
