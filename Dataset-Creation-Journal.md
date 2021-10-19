@@ -22,7 +22,7 @@
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
    - Solved using POST requests to the PubChem API as suggested by the documentation
- - Complexity problems. Algorithm taking too long to run
+ - Complexity issues. Algorithms taking too long to run
    - Solved using code refactoring and reformats
 
 
