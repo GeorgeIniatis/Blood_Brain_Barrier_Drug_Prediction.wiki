@@ -8,6 +8,7 @@
  - Recalculate BBB permeability as 1 for BBB+ and 0 for BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
    - BBB+ if LogBB >= -1
    - BBB- if LogBB < -1
+ - Remove any duplicates
 
 ## Process
 - Started with the [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset 
