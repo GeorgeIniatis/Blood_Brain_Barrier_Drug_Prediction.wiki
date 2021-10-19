@@ -71,3 +71,7 @@ Supervisor: Dr. Jake Lever
 ### 18 Oct 2021
 * *0.5 hour* Writing some code to use GET requests to populate chemical descriptors
 * *1 hour* Code refactoring and some brainstorming on how to use SIDER database
+
+### 19 Oct 2021
+* *2 hour* Writing some code to integrate SIDER datasets and get side effects
+
