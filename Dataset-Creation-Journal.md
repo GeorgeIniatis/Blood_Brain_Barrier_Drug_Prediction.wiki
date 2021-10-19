@@ -1,7 +1,7 @@
 ## Plan
  - Use all available datasets and augment them where necessary, calculating descriptors/etc
  - Use a subset of descriptors as in the [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
-   - Which means essentially keeping only the SMILES format and logBB from the different datasets found
+   - Which means essentially keeping only the SMILES format, the BBB permeability and the logBB when available from the different datasets found
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
  - Use the SIDER base to get SIDER_CID and Side_Effects
    - Decided to only use the PT (Preferred Term) side effects to make everything simpler. The LLT (Lowest Level Term) side effects are taken from labels of drugs but they can be too complicated. Multiple LLTs can be simplified using a single PT.
