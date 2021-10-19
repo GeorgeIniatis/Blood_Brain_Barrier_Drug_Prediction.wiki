@@ -3,6 +3,7 @@
  - Use a subset of descriptors as in the [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
    - Which means essentially keeping only the SMILES format and logBB from the different datasets found
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
+ - Use the SIDER base to get SIDER_CID and Side_Effects
  - Recalculate BBB permeability as 1 for BBB+ and BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
    - BBB+ if LogBB >= -1
    - BBB- if LogBB < -1
@@ -14,6 +15,7 @@
    - Added some new columns: PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB, Synonyms, SIDER_CID, Side_Effects
    - Recalculated BBB permeability
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
+   - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
    - Removed 28 unknown compounds (CID could not be found)
    - We were left with 577 compounds
 
