@@ -6,6 +6,7 @@
 ## Status Reports
 * [Report 1 (06/10/2021)](Report-1)
 * [Report 2 (13/10/2021)](Report-2)
+* [Report 3 (20/10/2021)](Report-3)
 
 ## Other Files
 * [Time Log](Time-Log)
