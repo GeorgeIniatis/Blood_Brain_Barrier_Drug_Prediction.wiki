@@ -4,7 +4,7 @@
    - Which means essentially keeping only the SMILES format and logBB from the different datasets found
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
  - Use the SIDER base to get SIDER_CID and Side_Effects
-   - Decided to use only the PT (Preferred Term) side effects to make everything simpler. The LLT (Lowest Level Term) side effects are taken from labels of drugs but they can be too complicated. Multiple LLTs can be simplified using a single PT.
+   - Decided to only use the PT (Preferred Term) side effects to make everything simpler. The LLT (Lowest Level Term) side effects are taken from labels of drugs but they can be too complicated. Multiple LLTs can be simplified using a single PT.
  - Recalculate BBB permeability as 1 for BBB+ and BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
    - BBB+ if LogBB >= -1
    - BBB- if LogBB < -1
