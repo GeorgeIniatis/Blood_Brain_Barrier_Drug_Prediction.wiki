@@ -1,4 +1,5 @@
 - Worked on the dataset
+   - Process followed available at [Dataset Creation Journal](Dataset-Creation-Journal)
    - Retrieved all chemical descriptors I wanted from PubChem API. No need for RDKit
    - Retrieved side effects from SIDER dataset
    - Current size of dataset: 2530. Available in the repo
