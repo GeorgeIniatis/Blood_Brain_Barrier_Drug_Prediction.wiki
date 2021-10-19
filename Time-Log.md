@@ -77,7 +77,7 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Had a look at Google Searches
 * *1.5 hours* Dataset work
 * *0.5 hour* Updating wiki
-* *1.5 hours* Trying to code an algorithm to remove duplicates
+* *2 hours* Debugging a json related bug
 
 
 
