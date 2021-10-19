@@ -30,6 +30,6 @@
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
    - Solved using POST requests to the PubChem API as suggested by the documentation
  - Complexity issues. Algorithms taking too long to run
-   - Solved using code refactoring and reformats
+   - Solved using code refactoring, reformats and making use of binary searches where possible
 
 
