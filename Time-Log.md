@@ -73,5 +73,8 @@ Supervisor: Dr. Jake Lever
 * *1 hour* Code refactoring and some brainstorming on how to use SIDER database
 
 ### 19 Oct 2021
-* *2 hour* Writing some code to integrate SIDER datasets and get side effects
+* *2 hours* Writing some code to integrate SIDER datasets and get side effects
+* *0.5 hour* Had a look at Google Searches
+
+
 
