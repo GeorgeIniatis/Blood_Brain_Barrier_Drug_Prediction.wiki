@@ -8,3 +8,5 @@
    - Not entirely familiar with web scraping
    - Will search for a tutorial/resources
    - Thinking of using the drug names in the SIDER dataset to perform the Google Searches and discover BBB permeability so we have a larger set of drugs with known side effects
+- Question/Topics to discuss:
+   - General feedback about the project so far. Anything to improve
