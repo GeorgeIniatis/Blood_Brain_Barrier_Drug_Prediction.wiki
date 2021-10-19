@@ -75,8 +75,9 @@ Supervisor: Dr. Jake Lever
 ### 19 Oct 2021
 * *2 hours* Writing some code to integrate SIDER datasets and get side effects
 * *0.5 hour* Had a look at Google Searches
-* *1.5 hour* Dataset work
+* *1.5 hours* Dataset work
 * *0.5 hour* Updating wiki
+* *1.5 hours* Trying to code an algorithm to remove duplicates
 
 
 
