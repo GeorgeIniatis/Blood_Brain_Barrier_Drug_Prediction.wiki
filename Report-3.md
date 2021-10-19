@@ -2,8 +2,7 @@
    - Process followed available at [Dataset Creation Journal](Dataset-Creation-Journal)
    - Retrieved all chemical descriptors I wanted from PubChem API. No need for RDKit
    - Retrieved side effects from SIDER dataset
-   - Current size of dataset: 2530. Available in the repo (Dataset.xlsx) along with the code used to create it (modify_dataset.py)
-   - Need to create a check_duplicates method
+   - Current size of dataset: 2107, after removing any duplicates. Available in the repo (Dataset.xlsx) along with the code used to create it (modify_dataset.py)
 - Had a short look at Automated Google Searches
    - Not entirely familiar with web scraping
    - Will search for a tutorial/resources
