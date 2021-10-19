@@ -10,7 +10,7 @@
    - BBB- if LogBB < -1
 
 ## Process
-- Started with the [Singh et al. ](A classification model for blood brain barrier penetration)(https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset 
+- Started with the [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset 
    - Removed all columns except SMILES, Name, LogBB, Class
    - Cleared Name column to repopulate
    - Added some new columns: PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB, Synonyms, SIDER_CID, Side_Effects
@@ -19,7 +19,7 @@
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
    - Removed 28 unknown compounds (CID could not be found)
    - We were left with 577 compounds
-- Added on top of it the [Zhao et al. ](Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes) datasets
+- Added on top of it the [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)](https://pubs.acs.org/doi/10.1021/ci600312d) datasets
    - Took the SMILES and BBB-Crossing columns
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
