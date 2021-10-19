@@ -24,6 +24,8 @@
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
    - Removed 37 unknown compounds (CID could not be found)
+- Dataset before removing duplicates was 2529
+- Dataset after removing duplicates was 2107
    
 
 
