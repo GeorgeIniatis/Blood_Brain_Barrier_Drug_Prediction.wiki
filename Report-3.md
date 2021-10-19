@@ -1,0 +1,8 @@
+- Worked on the dataset
+   - Retrieved all chemical descriptors I wanted from PubChem API. No need for RDKit
+   - Retrieved side effects from SIDER dataset
+   - Current size of dataset: 2530. Available in the repo
+- Had a short look at Automated Google Searches
+   - Not entirely familiar with web scraping
+   - Will search for a tutorial/resources
+   - Thinking of using the drug names in the SIDER dataset to perform the Google Searches and discover BBB permeability so we have a larger set of drugs with their side effects
