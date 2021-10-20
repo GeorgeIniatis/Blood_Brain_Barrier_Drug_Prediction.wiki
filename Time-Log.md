@@ -80,7 +80,7 @@ Supervisor: Dr. Jake Lever
 * *2 hours* Debugging a json related bug
 
 ### 19 Oct 2021
-* *2 hours* Dataset work
+* *2.5 hours* Dataset work
 
 
 
