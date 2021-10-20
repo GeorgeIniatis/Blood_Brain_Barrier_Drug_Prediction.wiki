@@ -31,7 +31,7 @@
    - Populated the chemical descriptors and side effects
    - Removed 3 unknown compounds (PubChem_CID could not be found)
 - Dataset before removing any duplicates or unknown compounds was 2968 compounds and drugs
-- Dataset after removing duplicates and unknown compound is currently at 2107 compounds and drugs
+- Dataset after removing duplicates and unknown compound is currently at 2250 compounds and drugs
    
 
 
