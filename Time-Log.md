@@ -79,5 +79,8 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Updating wiki
 * *2 hours* Debugging a json related bug
 
+### 19 Oct 2021
+* *2 hours* Dataset work
+
 
 
