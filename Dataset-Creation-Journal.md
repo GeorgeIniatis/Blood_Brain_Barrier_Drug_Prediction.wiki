@@ -32,8 +32,8 @@
    - For the datasets that had provided the logBB, BBB permeability was recalculated based on the threshold mentioned
    - Populated the chemical descriptors and side effects
 - Dataset before removing any duplicates or unknown compounds was 3471 compounds and drugs
-- Dataset after removing duplicates and unknown compound is currently at 2250 compounds and drugs
-   
+- Dataset after removing duplicates and unknown compound is currently at 2271compounds and drugs
+- Noticed a diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 
 
 ## Problems Encountered
