@@ -27,7 +27,7 @@
 - Added on top of it the [Gao et al. (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
    - No SMILES were provided, just the drug Name and the SIDER_CID
    - Populated SMILES and PubChem_CID first using the PubChem API, utilizing the drug name, and then retrieved the chemical descriptors and side effects
-   - Removed 3 unknown compounds (PubChem_CID could not be found
+   - Removed 3 unknown compounds (PubChem_CID could not be found)
 - Dataset before removing any duplicates or unknown compounds was 2968
 - Dataset after removing duplicates and unknown compound is currently at 2107
    
