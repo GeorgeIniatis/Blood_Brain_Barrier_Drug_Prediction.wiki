@@ -11,26 +11,14 @@
  - Remove any duplicates and unknown compounds
 
 ## Process
-- Started with the [Singh et al. (A classification model for blood brain barrier penetration)](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset 
-   - Removed all columns except SMILES, Name, LogBB, Class
-   - Cleared Name column to repopulate
-   - Added some new columns: PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB, Synonyms, SIDER_CID, Side_Effects
-   - Recalculated BBB permeability based on the threshold mentioned above
-   - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
-   - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
-   - Removed 28 unknown compounds (PubChem_CID could not be found)
-- Added on top of it the [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)](https://pubs.acs.org/doi/10.1021/ci600312d) datasets
-   - Took the SMILES and BBB-Crossing columns
-   - Populated the chemical descriptors and side effects
-- Added on top of it the [Gao et al. (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
-   - No SMILES were provided. Took the drug Name and BBB-Crossing columns
-   - Populated SMILES first, using the PubChem API by utilizing the drug name
-   - Repopulated Name
-   - Populated the chemical descriptors and side effects
-- Added on top of it the [Zhang et al. (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0) datasets
-   - Took the SMILES and either the logBB or the BBB permeability
-   - For the datasets that had provided the logBB, BBB permeability was recalculated based on the threshold mentioned
-   - Populated the chemical descriptors and side effects
+- Started with the [Singh et al.](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset and added on top of it the [Zhao et al](https://pubs.acs.org/doi/10.1021/ci600312d), [Gao et al](https://academic.oup.com/bioinformatics/article/33/6/901/2623044), [Zhang et al](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0) datasets
+   - All columns were removed except the ones with the SMILES format, drug Name, experimental logBB value and BBB permeability (Class)
+   - When the experimental logBB was available, BBB permeability was recalculated based on the threshold mentioned above
+   - When SMILES was available it was used to retrieve the PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and the drug Name (Essentially the first synonym) using the PubChem API
+   - When SMILES wasn't available but the drug Name was, and it was used to retrieve the SMILES format and then from there all the mentioned descriptors and variables were retrieved
+   - Once the synonyms were retrieved for a specific drug or compound they were looked up in the SIDER dataset. If a synonym was found in the SIDER dataset we retrieved the SIDER_CID and the associated Side_Effects
+   - Unknown and duplicate compounds and drugs were removed
+   - The dataset was sorted based on Name
 - Dataset before removing any duplicates or unknown compounds was 3471 compounds and drugs
 - Dataset after removing duplicates and unknown compound is currently at 2271compounds and drugs
 - Noticed a diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
