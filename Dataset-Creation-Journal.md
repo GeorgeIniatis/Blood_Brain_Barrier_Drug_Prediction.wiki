@@ -18,14 +18,16 @@
    - Recalculated BBB permeability
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
-   - Removed 28 unknown compounds (CID could not be found)
+   - Removed 28 unknown compounds (PubChem_CID could not be found)
 - Added on top of it the [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)](https://pubs.acs.org/doi/10.1021/ci600312d) datasets
    - Took the SMILES and BBB-Crossing columns
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
-   - Removed 37 unknown compounds (CID could not be found)
-- Dataset before removing duplicates was 2529
-- Dataset after removing duplicates was 2107
+   - Removed 37 unknown compounds (PubChem_CID could not be found)
+- Added on top of it the [Gao et al. (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
+   - No SMILES were provided, just the drug Name and the SIDER_CID
+   - Populated SMILES and PubChem_CID first using the PubChem API and then retrieved the chemical descriptors and side effects
+   - Removed 3 unknown compounds (PubChem_CID could not be found
    
 
 
