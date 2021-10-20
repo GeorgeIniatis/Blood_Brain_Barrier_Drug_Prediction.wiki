@@ -15,14 +15,13 @@
    - Removed all columns except SMILES, Name, LogBB, Class
    - Cleared Name column to repopulate
    - Added some new columns: PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB, Synonyms, SIDER_CID, Side_Effects
-   - Recalculated BBB permeability
+   - Recalculated BBB permeability based on the threshold mentioned above
    - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
    - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
    - Removed 28 unknown compounds (PubChem_CID could not be found)
 - Added on top of it the [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)](https://pubs.acs.org/doi/10.1021/ci600312d) datasets
    - Took the SMILES and BBB-Crossing columns
-   - Retrieved PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and Name(Basically the first synonym) using the PubChem API
-   - Retrieved SIDER_CID  and Side_Effects for available compounds/drugs
+   - Populated the chemical descriptors and side effects
 - Added on top of it the [Gao et al. (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
    - No SMILES were provided. Took the drug Name and BBB-Crossing columns
    - Populated SMILES first, using the PubChem API by utilizing the drug name
@@ -31,7 +30,7 @@
 - Added on top of it the [Zhang et al. (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0) datasets
    - Took the SMILES and either the logBB or the BBB permeability
    - For the datasets that had provided the logBB, BBB permeability was recalculated based on the threshold mentioned
-   - 
+   - Populated the chemical descriptors and side effects
 - Dataset before removing any duplicates or unknown compounds was 3471 compounds and drugs
 - Dataset after removing duplicates and unknown compound is currently at 2250 compounds and drugs
    
