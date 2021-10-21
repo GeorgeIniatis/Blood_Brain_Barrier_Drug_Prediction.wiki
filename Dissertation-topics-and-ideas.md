@@ -1,0 +1,10 @@
+- LogBB threshold used
+- The nature of the problem itself. Binary or regression
+- Clearly explain where we got out data, what we collected and how we processed them
+- Clearly explain how the models were created and how they were validated and evaluated. What methods were used
+- By explain the whole process in a logical manner, people can recreate our work and check it for any mistakes
+- Report on the results gathered and discuss any possible conclusions
+- Create some graphs/visualisations
+- Challenges faced when creating the dataset itself
+   - Class imbalance. Can we actually know the real distributions of drugs and their BBB?
+   - Diminishing returns trend
