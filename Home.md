@@ -13,6 +13,6 @@
 * [Time Log](Time-Log)
 * [Research Journal](Research-Journal)
 * [Dataset Creation Journal](Dataset-Creation-Journal)
-* [Dissertation-topics-and-ideas](Dissertation-topics-and-ideas)
+* [Dissertation topics and ideas](Dissertation-topics-and-ideas)
 
 ## References
