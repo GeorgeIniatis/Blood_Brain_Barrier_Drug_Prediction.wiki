@@ -79,9 +79,12 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Updating wiki
 * *2 hours* Debugging a json related bug
 
-### 19 Oct 2021
+### 20 Oct 2021
 * *2.5 hours* Dataset work
 * *0.5 hour* Updating wiki
+
+### 21 Oct 2021
+* *0.5 hour* Making Side_Effects json compatible
 
 
 
