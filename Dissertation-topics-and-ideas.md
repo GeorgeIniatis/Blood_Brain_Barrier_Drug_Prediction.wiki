@@ -7,4 +7,6 @@
 - Create some graphs/visualisations
 - Challenges faced when creating the dataset itself
    - Class imbalance. Can we actually know the real distributions of drugs and their BBB?
+   - SMILES involving special characters
+   - Complexity issues
    - Diminishing returns trend
