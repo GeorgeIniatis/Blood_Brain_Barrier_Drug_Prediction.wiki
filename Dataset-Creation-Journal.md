@@ -3,8 +3,8 @@
  - Use a subset of descriptors as in the [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
    - Which means essentially keeping only the SMILES format, the BBB permeability and the logBB when available from the different datasets found
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
- - Use the SIDER base to get SIDER_CID and Side_Effects
-   - Decided to only use the PT (Preferred Term) side effects to make everything simpler. The LLT (Lowest Level Term) side effects are taken from labels of drugs but they can be too complicated. Multiple LLTs can be simplified using a single PT.
+ - Use the SIDER base to get SIDER_CID, Side_Effects and Indications
+   - Decided to only use the PT (Preferred Term) side effects and indications to make everything simpler. The LLT (Lowest Level Term) side effects are taken from labels of drugs but they can be too complicated. Multiple LLTs can be simplified using a single PT.
  - Recalculate BBB permeability as 1 for BBB+ and 0 for BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
    - BBB+ if LogBB >= -1
    - BBB- if LogBB < -1
@@ -16,9 +16,9 @@
    - When the experimental logBB was available, BBB permeability was recalculated based on the threshold mentioned above
    - When SMILES was available it was used to retrieve the PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and the drug Name (Essentially the first synonym) using the PubChem API
    - When SMILES wasn't available but the drug Name was, it was used to retrieve the SMILES format and then from there all the mentioned descriptors and variables were retrieved
-   - Once the synonyms were retrieved for a specific drug or compound they were looked up in the SIDER dataset. If a synonym was found in the SIDER dataset we retrieved the SIDER_CID and the associated Side_Effects
+   - Once the synonyms were retrieved for a specific drug or compound they were looked up in the SIDER dataset. If a synonym was found in the SIDER dataset we retrieved the SIDER_CID and the associated Side_Effects and Indications
    - Unknown and duplicate compounds and drugs were removed
-   - The dataset was sorted based on Name
+   - The dataset was sorted based on drug Name
 - Dataset before removing any duplicates or unknown compounds was 3471 compounds and drugs
 - Dataset after removing duplicates and unknown compound is currently at 2271 compounds and drugs
    - 1761 BBB+
