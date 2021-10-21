@@ -12,7 +12,7 @@ Q: Can we actually trust the results we get from Google Searches:
 - We could look at the sources 
 
 
-Brainstorming
+Brainstorming:
 - Is there a way to infer the side effects for the compounds and drugs that currently don't have any associated with them? 
    - Or do we just treat their side effects as not available?
 - Can we figure out the side effects that have the most impact on BBB
