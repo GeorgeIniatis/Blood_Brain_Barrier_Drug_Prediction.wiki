@@ -87,7 +87,9 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Making Side_Effects json compatible
 * *0.5 hour* Meeting with supervisor
 * *0.5 hour* Writing meeting minutes and plan of action
+* *0.5 hour* Updating wiki
 * *2 hours* One hot encoding for side effects
+* *1 hour* Integrating Indications dataset and creating a one hot encoding
 
 
 
