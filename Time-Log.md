@@ -85,6 +85,9 @@ Supervisor: Dr. Jake Lever
 
 ### 21 Oct 2021
 * *0.5 hour* Making Side_Effects json compatible
+* *0.5 hour* Meeting with supervisor
+* *1.5 hour* One hot encoding for side effects
+
 
 
 
