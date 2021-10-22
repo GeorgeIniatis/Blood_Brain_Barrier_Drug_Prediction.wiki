@@ -91,6 +91,11 @@ Supervisor: Dr. Jake Lever
 * *2 hours* One hot encoding for side effects
 * *1 hour* Integrating Indications dataset and creating a one hot encoding
 
+### 22 Oct 2021
+* *2.5 hours* Automated Google Searches. Led me to discovering a really important bug
+* *2 hours* Debugging and repopulating dataset
+
+
 
 
 
