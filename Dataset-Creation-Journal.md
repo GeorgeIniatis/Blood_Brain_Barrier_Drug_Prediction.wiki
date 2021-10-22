@@ -19,7 +19,7 @@
    - Once the synonyms were retrieved for a specific drug or compound they were looked up in the SIDER dataset. If a synonym was found in the SIDER dataset we retrieved the SIDER_CID and the associated Side_Effects and Indications
    - Unknown and duplicate compounds and drugs were removed
    - The dataset was sorted based on drug Name
-- Dataset before removing any duplicates or unknown compounds was 3471 compounds and drugs
+- Dataset before removing any duplicates or unknown compounds was 3476 compounds and drugs
 - Dataset after removing duplicates and unknown compound is currently at 2257 compounds and drugs
    - 1753 BBB+
    - 504 BBB-
