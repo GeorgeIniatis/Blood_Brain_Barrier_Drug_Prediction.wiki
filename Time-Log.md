@@ -93,7 +93,7 @@ Supervisor: Dr. Jake Lever
 
 ### 22 Oct 2021
 * *2.5 hours* Automated Google Searches. Led me to discovering a really important bug
-* *2 hours* Debugging and repopulating dataset
+* *2.5 hours* Debugging and repopulating dataset
 
 
 
