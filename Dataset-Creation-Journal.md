@@ -31,5 +31,7 @@
    - Solved using POST requests to the PubChem API as suggested by the documentation
  - Complexity issues. Algorithms taking too long to run
    - Solved using code refactoring, reformats and making use of binary searches where possible
+ - Discovered a bug with one of the functions
+  - Fixed but had to recalculate the whole dataset 
 
 
