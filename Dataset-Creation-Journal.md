@@ -20,9 +20,9 @@
    - Unknown and duplicate compounds and drugs were removed
    - The dataset was sorted based on drug Name
 - Dataset before removing any duplicates or unknown compounds was 3476 compounds and drugs
-- Dataset after removing duplicates and unknown compound is currently at 2257 compounds and drugs
-   - 1753 BBB+
-   - 504 BBB-
+- Dataset after removing duplicates and unknown compound is currently at 2261 compounds and drugs
+   - 1755 BBB+
+   - 506 BBB-
 - Noticed a diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 
 
