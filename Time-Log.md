@@ -95,6 +95,8 @@ Supervisor: Dr. Jake Lever
 * *2.5 hours* Automated Google Searches. Led me to discovering a really important bug
 * *2.5 hours* Debugging and repopulating dataset
 
+### 23 Oct 2021
+* *2 hours* Trying to get some results from Google Searches. Google seems to only allow a certain number of results to be retrieved
 
 
 
