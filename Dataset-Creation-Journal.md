@@ -15,7 +15,8 @@
    - All columns were removed except the ones with the SMILES format, drug Name, experimental logBB value and BBB permeability (Class)
    - When the experimental logBB was available, BBB permeability was recalculated based on the threshold mentioned above
    - When SMILES was available it was used to retrieve the PubChem_CID, MW, TPSA, xLogP, NHD, NHA, NRB, Synonyms and the drug Name (Essentially the first synonym) using the PubChem API
-   - When SMILES wasn't available but the drug Name was, it was used to retrieve the SMILES format and then from there all the mentioned descriptors and variables were retrieved
+   - When SMILES wasn't available but the drug Name was, it was used to retrieve the PubChem_CID and SMILES format and then from there all the mentioned descriptors and variables were retrieved
+    - If a compound or drug returned multiple PubChem_CIDs and SMILES it was removed from the dataset
    - Once the synonyms were retrieved for a specific drug or compound they were looked up in the SIDER dataset. If a synonym was found in the SIDER dataset we retrieved the SIDER_CID and the associated Side_Effects and Indications
    - Unknown and duplicate compounds and drugs were removed
    - The dataset was sorted based on drug Name
