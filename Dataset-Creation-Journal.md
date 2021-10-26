@@ -1,6 +1,6 @@
 ## Plan
  - Use all available datasets and augment them where necessary, calculating descriptors/etc
- - Perform Automated Google Searches to find compounds/drugs not in our datasets
+ - Perform Automated Google Searches to find mainly BBB- compounds/drugs not in our datasets in an effort to reduce the class imbalance
  - Use a subset of descriptors as in the [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
    - Which means essentially keeping only the SMILES format, the BBB permeability and the logBB when available from the different datasets found
  - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
@@ -26,7 +26,14 @@
    - 1755 BBB+
    - 506 BBB-
 - Noticed a diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
-
+- Performed Automated Google Searches using 2 methods
+   - Method 1:
+     - Ran 4 queries and gathered roughly 100 URLs, returned from google search results, for each
+     - For each URL the html was retrieved and regular expressions were used to get a match based on the query. What we were interested in was the word before the query text
+    - For each match then we tried to retrieve the PubChem_CID and SMILES format
+    - 31 matches were returned and they were manually verified for obvious reasons
+    - 15 were found to be usable
+     
 
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
