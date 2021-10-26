@@ -33,7 +33,7 @@
      - For each match then we tried to retrieve the PubChem_CID and SMILES format
      - 31 matches were returned and they were manually verified for obvious reasons
      - 15 were found to be usable
-     - 
+     - Obviously this strategy is unfeasible. It would actually be easier just to conduct manual google searches from the start
      
 
 ## Problems Encountered
