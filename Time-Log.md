@@ -101,6 +101,12 @@ Supervisor: Dr. Jake Lever
 ### 24 Oct 2021
 * *1 hour* Automated google searches coding and running script
 
+## Week 6
+
+### 26 Oct 2021
+* *1.5 hours* Automated google searches coding and running script
+* *0.5 hour* Updating wiki
+
 
 
 
