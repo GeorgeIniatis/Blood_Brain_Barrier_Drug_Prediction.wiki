@@ -44,6 +44,6 @@
  - Discovered a bug with one of the functions
    - Fixed but had to repopulate the whole dataset 
  - While performing automated google searches after roughly 100 search results were retrieved google seemed to discover a bot was used
-   - For method 1 limited number of results retrieved for each query to 100
+   - For method 1 the number of results retrieved for each query was limited to 100
 
 
