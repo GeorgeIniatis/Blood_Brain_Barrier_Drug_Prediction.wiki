@@ -30,9 +30,10 @@
    - Method 1:
      - Ran 4 queries and gathered roughly 100 URLs, returned from google search results, for each
      - For each URL the html was retrieved and regular expressions were used to get a match based on the query. What we were interested in was the word before the query text
-    - For each match then we tried to retrieve the PubChem_CID and SMILES format
-    - 31 matches were returned and they were manually verified for obvious reasons
-    - 15 were found to be usable
+     - For each match then we tried to retrieve the PubChem_CID and SMILES format
+     - 31 matches were returned and they were manually verified for obvious reasons
+     - 15 were found to be usable
+     - 
      
 
 ## Problems Encountered
@@ -42,5 +43,7 @@
    - Solved using code refactoring, reformats and making use of binary searches where possible
  - Discovered a bug with one of the functions
    - Fixed but had to repopulate the whole dataset 
+ - While performing automated google searches after roughly 100 search results were retrieved google seemed to discover a bot was used
+   - For method 1 limited number of results retrieved for each query to 100
 
 
