@@ -27,9 +27,9 @@
    - 506 BBB-
 - Noticed a diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 - Performed Automated Google Searches
-   - Ran 4 queries and gathered roughly 100 URLs, returned from google search results, for each
-    - For each URL the html was retrieved and regular expressions were used to get a match based on the query. What we were interested in was the word before the query text
-    - For each match then we tried to retrieve the PubChem_CID and SMILES format
+   - Ran 13 queries and gathered roughly URLs from Google Search Results
+    - For each URL the html was retrieved and a regular expression was used to get a match based on the query. What we were interested in was the word before the query text but the whole match was retrieved for manual verification purposes
+    - UPDATE
     - 31 matches were returned and they were manually verified for obvious reasons
     - 15 were found to be usable
     - Obviously this strategy is unsustainable. It would actually be easier just to conduct manual google searches from the start
