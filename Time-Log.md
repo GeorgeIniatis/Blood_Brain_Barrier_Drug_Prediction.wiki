@@ -99,13 +99,17 @@ Supervisor: Dr. Jake Lever
 * *2 hours* Trying to get some results from Google Searches. Google seems to only allow a certain number of results to be retrieved
 
 ### 24 Oct 2021
-* *1 hour* Automated google searches coding and running script
+* *1 hour* Automated google searches coding 
 
 ## Week 6
 
 ### 26 Oct 2021
-* *5 hours* Automated google searches coding and running script
+* *5 hours* Automated google searches coding 
 * *0.5 hour* Updating wiki
+
+### 27 Oct 2021
+* *1 hours* Automated google searches coding 
+
 
 
 
