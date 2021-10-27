@@ -25,7 +25,7 @@
 - Dataset after removing duplicates and unknown compound is currently at 2261 compounds and drugs
    - 1755 BBB+
    - 506 BBB-
-- Noticed a diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
+- Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 - Performed Automated Google Searches
    - Ran 13 queries and gathered roughly URLs from Google Search Results
     - For each URL the html was retrieved and a regular expression was used to get a match based on the query. What we were interested in was the word before the query text but the whole match was retrieved for manual verification purposes
