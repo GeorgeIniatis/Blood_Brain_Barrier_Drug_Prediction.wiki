@@ -27,11 +27,10 @@
    - 506 BBB-
 - Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 - Performed Automated Google Searches
-   - Ran 13 queries and gathered roughly 100 URLs from Google Search Results
-    - For each URL the html was retrieved and a regular expression was used to get a match based on the query. What we were interested in was the word before the query text but the whole match was retrieved for manual verification purposes
-    - 505 matches were returned but they were found to be too noisy after some manual verification for obvious reasons
-    - Obviously this strategy is unsustainable. It would actually be easier just to conduct manual google searches from the start
-   - Ran the same 13 queries but this time specifically targeted at 2 reliable sites (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/)
+   - Performing specific drug-targeted google searches was proven to be ineffective. Would get irrelevant results
+   - Performing different general queries to gather as much data as possible was proven to be ineffective as well. Too noisy
+   - Decided to perform site-targeted (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/) queries to gather as much reliable data as possible decreasing the efforts needed to verify results
+   - For each query roughly 100 URLs were retrieved and regular expressions were used to retrieved matches. We were interested at the words before the query text
 
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
