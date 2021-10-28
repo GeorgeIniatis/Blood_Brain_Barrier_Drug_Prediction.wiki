@@ -47,7 +47,7 @@
    - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
    - To remove uncertainty from my dataset, drugs with multiple SMILES were decided to be removed
    - Fixed but had to repopulate the whole dataset which took a couple of hours
- - While performing automated google searches after roughly 100 search results were retrieved google seemed to discover a bot was being used
+ - While performing automated google searches, after roughly 100 search results were retrieved, google seemed to discover a bot was being used
    - Multiple queries were used to gather as much data as possible
 
 
