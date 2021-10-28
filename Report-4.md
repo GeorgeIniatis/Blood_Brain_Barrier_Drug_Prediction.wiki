@@ -7,8 +7,8 @@
    - Retrieved indicators from SIDER database 
    - Produced one hot encodings for both side effects and indicators 
 - Performed Automated Google Searches
-   - Performing specific drug-targeted google searches was proven to be ineffective
-   - Performing 13 different general queries to gather as much data as possible was proven to be ineffective as well
+   - Performing specific drug-targeted google searches was proven to be ineffective. Would get irrelevant results
+   - Performing different general queries to gather as much data as possible was proven to be ineffective as well. Too noisy
    - Decided to perform site-targeted queries to gather as much reliable data as possible without the need of manual verification
    - For each query roughly 100 URLs were retrieved and regular expressions were used to retrieved matches
    - Google seemed to discovered a bot was being used after roughly 100 URLs were retrieved
