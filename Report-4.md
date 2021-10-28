@@ -1,5 +1,6 @@
  - Worked on the dataset
    - Discovered a minor bug, involving the get_pubchem_cid_and_smiles_using_name function, that could introduce some errors in the dataset
+   - Only affected the entries associated with the [Gao et al.](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
    - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
    - To remove uncertainty from my dataset drugs with multiple SMILES are removed
    - Instead of just fixing the mistake and removing the affected entries I decided to repopulate the whole dataset which was easy given my functions
