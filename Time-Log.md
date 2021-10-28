@@ -111,6 +111,10 @@ Supervisor: Dr. Jake Lever
 * *3 hours* Automated google searches coding 
 * *1.5 hours* Manual verification of results
 
+### 28 Oct 2021
+* *0.5 hour* Updating wiki
+
+
 
 
 
