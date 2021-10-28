@@ -1,9 +1,14 @@
  - Worked on the dataset
-   - Retrieved indicators from SIDER database
+   - Discovered a minor bug, involving the get_pubchem_cid_and_smiles_using_name function, that could introduce some errors in the dataset
+   - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
+   - To remove uncertainty from my dataset drugs with multiple SMILES are removed
+   - Instead of just fixing the mistake and removing the affected entries I decided to repopulate the whole dataset which was easy given my functions
+   - Retrieved indicators from SIDER database 
    - Produced one hot encodings for both side effects and indicators 
 - Performed Automated Google Searches
-   - Performing targeted google searches was proven ineffective. Decided to perform 13 different general queries to gather as much data as possible
+   - Performing targeted google searches was proven to be ineffective. Decided to perform 13 different general queries to gather as much data as possible
    - For each query roughly 100 URLs were retrieved and regular expressions were used to retrieved matches
+   - Google seemed to discovered a bot was being used after roughly 100 URLs were retrieved
    - Currently in the process of manually verifying results and adding them to the dataset
 - Question/Topics to discuss
    - Next steps. ML tutorials and material?
