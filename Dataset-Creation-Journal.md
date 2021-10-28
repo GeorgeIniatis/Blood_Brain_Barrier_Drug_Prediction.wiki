@@ -42,8 +42,11 @@
    - Solved using POST requests to the PubChem API as suggested by the documentation
  - Complexity issues. Algorithms taking too long to run
    - Solved using code refactoring, reformats and making use of binary searches where possible
- - Discovered a bug with one of the functions
-   - Fixed but had to repopulate the whole dataset 
+ - Discovered a bug with one of the functions, get_pubchem_cid_and_smiles_using_name
+   - Only affected the entries associated with the [Gao et al.](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
+   - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
+   - To remove uncertainty from my dataset, drugs with multiple SMILES were decided to be removed
+   - Fixed but had to repopulate the whole dataset which took a couple of hours
  - While performing automated google searches after roughly 100 search results were retrieved google seemed to discover a bot was being used
    - Multiple queries were used to gather as much data as possible
 
