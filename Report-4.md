@@ -1,0 +1,9 @@
+ - Worked on the dataset
+   - Retrieved indicators from SIDER database
+   - Produced one hot encodings for both side effects and indicators 
+- Performed Automated Google Searches
+   - Performing targeted google searches was proven ineffective. Decided to perform 13 different general queries to gather as much data as possible
+   - For each query roughly 100 URLs were retrieved and regular expressions were used to retrieved matches
+   - Currently in the process of manually verifying results and adding them to the dataset
+- Question/Topics to discuss
+   - Next steps. ML tutorials and material?
