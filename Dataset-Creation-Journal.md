@@ -29,13 +29,9 @@
 - Performed Automated Google Searches
    - Ran 13 queries and gathered roughly 100 URLs from Google Search Results
     - For each URL the html was retrieved and a regular expression was used to get a match based on the query. What we were interested in was the word before the query text but the whole match was retrieved for manual verification purposes
-    - 505 matches were returned and they were manually verified for obvious reasons using the retrieved matched string and visiting the URL
-    - Matches that were labelled as 'Pass' were then manually verified a second time
-    - ? were found to be usable
+    - 505 matches were returned but they were found to be too noisy after some manual verification for obvious reasons
     - Obviously this strategy is unsustainable. It would actually be easier just to conduct manual google searches from the start
-   
-     
-     
+   - Ran the same 13 queries but this time specifically targeted at 2 reliable sites (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/)
 
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
