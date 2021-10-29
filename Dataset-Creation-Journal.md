@@ -29,8 +29,8 @@
 - Performed Automated Google Searches
    - Performing specific drug-targeted google searches was proven to be ineffective. Would get irrelevant results
    - Performing different general queries to gather as much data as possible was proven to be ineffective as well. Too noisy
-   - Decided to perform site-targeted (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/) queries to gather as much reliable data as possible decreasing the efforts needed to verify results
-   - For each query roughly 100 URLs were retrieved and regular expressions were used to retrieved matches. We were interested at the words before the query text
+   - Decided to perform site-targeted (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/, https://www.ncbi.nlm.nih.gov/pmc/) queries to gather as much reliable data as possible decreasing the efforts needed to verify results
+   - For each query we would gather as much URLs as possible before getting a 429: Too many requests error and regular expressions were used to retrieved matches. We were interested at the words before the query text
 
 ## Problems Encountered
  - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
@@ -42,7 +42,7 @@
    - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
    - To remove uncertainty from my dataset, drugs with multiple SMILES were decided to be removed
    - Fixed but had to repopulate the whole dataset which took a couple of hours
- - While performing automated google searches, after roughly 100 search results were retrieved, google seemed to discover a bot was being used
-   - Multiple queries were used to gather as much data as possible
+ - While performing automated google searches, after roughly 100 search results were retrieved, a 429: Too many requests error would pop up. Possibly caused by a website discovering a bot was being used to scrape data
+   - Multiple queries were used to gather as much data as possible until that error was thrown
 
 
