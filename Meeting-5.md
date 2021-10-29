@@ -12,3 +12,4 @@ The supervisor asked me to pass along some examples.
 ## Action Plan
 - Have a look at PubMed API
 - Look at ML tutorials
+- Produce a short presentation
