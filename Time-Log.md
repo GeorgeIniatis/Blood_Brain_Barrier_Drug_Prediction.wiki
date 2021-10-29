@@ -118,6 +118,7 @@ Supervisor: Dr. Jake Lever
 
 ### 29 Oct 2021
 * *0.5 hour* Meeting with supervisor
+* *0.5 hour* Writing meeting minutes and plan of action
 
 
 
