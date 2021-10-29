@@ -121,6 +121,7 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Writing meeting minutes and plan of action
 * *0.5 hour* Working on presentation
 * *1.5 hour* Manually verifying google searches
+* *1.5 hour* PubMed API
 
 
 
