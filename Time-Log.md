@@ -128,6 +128,8 @@ Supervisor: Dr. Jake Lever
 
 ### 31 Oct 2021
 * *0.5 hour* Working on presentation
+* *0.5 hour* Regular expression calibration
+* *0.5 hour* Manually verifying results from PubMed searches
 
 
 
