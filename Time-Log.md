@@ -126,6 +126,8 @@ Supervisor: Dr. Jake Lever
 ### 30 Oct 2021
 * *3 hours* PubMed API
 
+### 31 Oct 2021
+* *0.5 hour* Working on presentation
 
 
 
