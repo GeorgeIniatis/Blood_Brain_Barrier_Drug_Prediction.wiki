@@ -1,4 +1,4 @@
-## Plan
+## Plan (Remove?)
 - Use all available datasets and augment them where necessary, calculating descriptors/etc
 - Use [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) to gather BBB- compounds and drugs, that are potentially not in the datasets already found, in an effort to reduce the class imbalance
 - Use a subset of descriptors as in the [Saber et al.](https://www.researchsquare.com/article/rs-29117/v1)
