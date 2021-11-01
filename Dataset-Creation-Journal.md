@@ -26,10 +26,10 @@
    - 1755 BBB+
    - 506 BBB-
 - Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
-- Performed Automated Google Searches
+- Tried to add more drugs and compounds by performing Automated Google Searches
    - Performing specific drug-targeted google searches was proven to be ineffective. Would get irrelevant results
    - Performing different general queries to gather as much data as possible was proven to be ineffective as well. Too noisy
-   - Decided to perform site-targeted (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/, https://www.ncbi.nlm.nih.gov/pmc/) queries to gather as much reliable data as possible decreasing the efforts needed to verify results
+   - Had the idea perform site-targeted (https://pubs.acs.org/, https://pubmed.ncbi.nlm.nih.gov/, https://www.ncbi.nlm.nih.gov/pmc/) queries to gather as much reliable data as possible decreasing the efforts needed to verify results but discussion with my supervisor pointed me to PubMed's API which i ended up using instead of Automated Google Searches
    - For each query we would gather as much URLs as possible before getting a 429: Too many requests error and regular expressions were used to retrieved matches. We were interested at the words before the query text
 
 ## Problems Encountered
