@@ -24,7 +24,6 @@
    - Matches were then loaded into excel files and manually verified
    - The resulting excel files produced from these searches can be found on the repo
    - PubMed searches produced 16, manually verified, compounds and drugs (15 BBB-, 1 BBB+) from 35 matches
-      - How many of them were unique?
    - Talk about PubMed Central
 - Unknown and duplicate compounds and drugs were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
