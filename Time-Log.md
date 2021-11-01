@@ -136,6 +136,7 @@ Supervisor: Dr. Jake Lever
 ### 1 Nov 2021
 * *0.5 hour* PubMed API calls coding
 * *0.5 hour* Manually verifying results from PubMed Central searches
+* *0.5 hour* Updating the Wiki
 
 
 
