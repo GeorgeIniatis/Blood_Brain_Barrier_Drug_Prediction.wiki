@@ -21,9 +21,10 @@
 - Used [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) to get abstracts from PubMed and academic papers from PubMed Central that matched my query "does not cross the blood brain barrier"
    - The various paragraphs of abstracts and academic papers were extracted using XML parsing
    - The sentences were then extracted and multiple regular expressions were used to find matches
-   - PubMed searches produced 16 unique compounds and drugs (15 BBB-, 1 BBB+)
-   - Talk about PubMed Central
+   - Matches were then loaded into excel files and manually verified
    - The resulting excel files produced from these searches can be found on the repo
+   - PubMed searches produced 16 unique, manually verified, compounds and drugs (15 BBB-, 1 BBB+)
+   - Talk about PubMed Central
 - Unknown and duplicate compounds and drugs were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
