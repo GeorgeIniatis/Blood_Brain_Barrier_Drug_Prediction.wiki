@@ -24,6 +24,7 @@
    - PubMed searches produced 16 unique compounds and drugs (15 BBB-, 1 BBB+)
 - Unknown and duplicate compounds and drugs were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
+- The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided
 - The dataset was sorted based on drug Name
 - Dataset before removing any duplicates or unknown compounds was 3476 compounds and drugs
 - Dataset after removing duplicates and unknown compound is currently at 2261 compounds and drugs
