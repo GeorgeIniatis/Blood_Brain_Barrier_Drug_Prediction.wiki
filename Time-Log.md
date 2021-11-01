@@ -131,6 +131,11 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Regular expression calibration
 * *0.5 hour* Manually verifying results from PubMed searches
 
+## Week 7
+
+### 1 Nov 2021
+* *0.5 hour* PubMed API calls coding
+
 
 
 
