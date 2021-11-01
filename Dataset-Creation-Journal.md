@@ -26,6 +26,8 @@
    - 1755 BBB+
    - 506 BBB-
 - Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
+
+## Unused Ideas
 - Tried to add more drugs and compounds by performing Automated Google Searches
    - Performing specific drug-targeted google searches was proven to be ineffective. Would get irrelevant results
    - Performing different general queries to gather as much data as possible was proven to be ineffective as well. Too noisy
