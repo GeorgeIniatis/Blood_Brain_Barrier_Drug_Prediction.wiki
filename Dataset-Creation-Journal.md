@@ -19,9 +19,11 @@
    - When SMILES wasn't available but the drug Name was, it was used to retrieve the PubChem_CID and SMILES format and then from there all the mentioned descriptors and variables were retrieved
    - Once the synonyms were retrieved for a specific drug or compound they were looked up in the SIDER dataset. If a synonym was found in the SIDER dataset we retrieved the SIDER_CID and the associated Side_Effects and Indications
 - Used [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) to get abstracts from PubMed and academic papers from PubMed Central that matched my query "does not cross the blood brain barrier"
-   - The abstracts and the various paragraphs of academic papers were extracted using XML parsing
+   - The various paragraphs of abstracts and academic papers were extracted using XML parsing
    - The sentences were then extracted and multiple regular expressions were used to find matches
    - PubMed searches produced 16 unique compounds and drugs (15 BBB-, 1 BBB+)
+   - Talk about PubMed Central
+   - The resulting excel files produced from these searches can be found on the repo
 - Unknown and duplicate compounds and drugs were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
