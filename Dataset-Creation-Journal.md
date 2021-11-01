@@ -1,15 +1,15 @@
 ## Plan
- - Use all available datasets and augment them where necessary, calculating descriptors/etc
- - Use [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) to gather BBB- compounds and drugs, that are potentially not in the datasets already found, in an effort to reduce the class imbalance
- - Use a subset of descriptors as in the [Saber et al.](https://www.researchsquare.com/article/rs-29117/v1)
-   - Which means essentially keeping only the SMILES format, the BBB permeability and the logBB when available from the different datasets found
- - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
- - Use the SIDER base to get SIDER_CID, Side_Effects and Indications
+- Use all available datasets and augment them where necessary, calculating descriptors/etc
+- Use [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) to gather BBB- compounds and drugs, that are potentially not in the datasets already found, in an effort to reduce the class imbalance
+- Use a subset of descriptors as in the [Saber et al.](https://www.researchsquare.com/article/rs-29117/v1)
+  - Which means essentially keeping only the SMILES format, the BBB permeability and the logBB when available from the different datasets found
+- Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
+- Use the SIDER base to get SIDER_CID, Side_Effects and Indications
    - Decided to only use the PT (Preferred Term) side effects and indications to make everything simpler. The LLT (Lowest Level Term) side effects are taken from labels of drugs but they can be too complicated. Multiple LLTs can be simplified using a single PT.
- - Recalculate BBB permeability as 1 for BBB+ and 0 for BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
-   - BBB+ if LogBB >= -1
-   - BBB- if LogBB < -1
- - Remove any duplicates and unknown compounds
+- Recalculate BBB permeability as 1 for BBB+ and 0 for BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
+  - BBB+ if LogBB >= -1
+  - BBB- if LogBB < -1
+- Remove any duplicates and unknown compounds
 
 ## Process
 - Started with the [Singh et al.](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset and added on top of it the [Zhao et al](https://pubs.acs.org/doi/10.1021/ci600312d), [Gao et al](https://academic.oup.com/bioinformatics/article/33/6/901/2623044), [Zhang et al](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0) datasets
