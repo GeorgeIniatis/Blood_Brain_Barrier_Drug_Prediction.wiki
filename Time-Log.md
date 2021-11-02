@@ -139,6 +139,7 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Updating the Wiki
 
 ### 2 Nov 2021
+* *0.5 hour* Group meeting with supervisor and other students
 * *2.5 hours* Trying to use Elsevier API. Unable to do so
 
 
