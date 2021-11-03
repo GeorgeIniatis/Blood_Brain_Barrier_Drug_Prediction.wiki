@@ -142,6 +142,10 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Group meeting with supervisor and other students
 * *2.5 hours* Trying to use Elsevier API. Unable to do so
 
+### 3 Nov 2021
+* *1.5 hours* Looking at Springer APIs
+
+
 
 
 
