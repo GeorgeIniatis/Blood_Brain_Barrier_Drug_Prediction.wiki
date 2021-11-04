@@ -51,8 +51,8 @@
  - Discovered a bug with one of the functions, get_pubchem_cid_and_smiles_using_name
    - Only affected the entries associated with the [Gao et al.](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
    - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
-   - To remove uncertainty from my dataset, drugs with multiple SMILES were decided to be removed
-   - Fixed but had to repopulate the whole dataset which took a couple of hours
+   - Fixed through some code refactoring. The titles of the compounds retrieved by PubChem would also be returned and compared with the drug name we are currently searching. If we find a match we return that specific compound CID and SMILES
+   - Had to repopulate the whole dataset which took a couple of hours
  - While performing automated google searches, after roughly 100 search results were retrieved, a 429: Too many requests error would pop up. Possibly caused by a website discovering a bot was being used to scrape data
    - Multiple queries were used to gather as much data as possible until that error was thrown
 
