@@ -145,6 +145,8 @@ Supervisor: Dr. Jake Lever
 ### 3 Nov 2021
 * *1.5 hours* Looking at Springer APIs
 
+### 4 Nov 2021
+* *0.5 hour* Meeting with supervisor
 
 
 
