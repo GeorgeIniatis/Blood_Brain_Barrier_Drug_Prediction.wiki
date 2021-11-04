@@ -147,7 +147,7 @@ Supervisor: Dr. Jake Lever
 
 ### 4 Nov 2021
 * *0.5 hour* Meeting with supervisor
-* *2 hours* Springer API work and PubMed API refactoring
+* *4 hours* Springer API work and PubMed API refactoring
 
 
 
