@@ -29,7 +29,7 @@
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
 - The dataset was sorted based on drug name
-- Dataset before removing any duplicates or unknown compounds was 3562 compounds and drugs
+- Dataset before removing any duplicates or unknown compounds was 3577 compounds and drugs
 - Dataset after removing duplicates and unknown compound is currently at 2321 compounds and drugs
    - 1755 BBB+
    - 566 BBB-
