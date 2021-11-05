@@ -150,6 +150,9 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Fixing Multiple SMILES issue
 * *6 hours* Springer API work and PubMed API refactoring
 
+### 5 Nov 2021
+* *0.5 hour* Writing meeting minutes and plan of action
+
 
 
 
