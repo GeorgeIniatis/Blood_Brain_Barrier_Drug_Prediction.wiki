@@ -23,7 +23,7 @@
    - The sentences were then extracted and multiple regular expressions were used to find matches
    - Matches were then loaded into excel files and manually verified
    - The resulting excel files produced from these searches can be found on the repo
-   - PubMed searches produced 16, manually verified, compounds and drugs (15 BBB-, 1 BBB+) from 35 matches
+   - PubMed searches produced 15, manually verified, compounds and drugs (14 BBB-, 1 BBB+) from 35 matches
    - PubMed Central produce 69, manually verified, compounds and drugs (69 BBB-) from 360 matches
 - Unknown and duplicate compounds and drugs were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
