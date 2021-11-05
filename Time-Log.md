@@ -154,6 +154,7 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Writing meeting minutes and plan of action
 * *0.5 hour* Fixing bug in PubMed API calls. Need to rerun PMC searches
 * *1 hour* Springer API work
+* *2 hours* Manually verifying searches
 
 
 
