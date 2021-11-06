@@ -13,5 +13,6 @@ Finally I mentioned that my productivity is probably going to decrease in the fo
 
 ## Action Plan
 - Keep working at Springer API
+- Fix multiple SMILES bug
 - ML tutorials
 - Look at any resources sent over by the supervisor 
