@@ -156,6 +156,8 @@ Supervisor: Dr. Jake Lever
 * *1 hour* Springer API work
 * *2 hours* Manually verifying searches
 
+### 6 Nov 2021
+* *1 hour* Manually verifying searches
 
 
 
