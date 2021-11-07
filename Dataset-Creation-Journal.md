@@ -24,18 +24,18 @@
    - Matches were then loaded into excel files and manually verified
    - The resulting excel files produced from these searches can be found on the repo
    - PubMed API searches produced 15, manually verified, compounds and drugs (14 BBB-, 1 BBB+) from 35 matches
-   - PubMed Central API searches produced 69, manually verified, compounds and drugs (69 BBB-) from 360 matches
+   - PubMed Central API searches produced 91, manually verified, compounds and drugs (91 BBB-) from 361 matches
    - Springer Meta V2 API searches produced 42, manually verified, compounds and drugs (41 BBB-, 1 BBB+) from 108 matches
-   - Springer Open access API searches produced ?
+   - Springer Open access API searches produced 109, manually verified, compounds and drugs (106 BBB-, 3 BBB+) from 491 matches
 - Unknown and duplicate compounds and drugs were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
 - The dataset was sorted based on drug name
-- Dataset before removing any duplicates or unknown compounds was 3577 compounds and drugs
-- Dataset after removing duplicates and unknown compound is currently at 2321 compounds and drugs
-   - 1755 BBB+
-   - 566 BBB-
-   - 334 entries having side effects and indications
+- Dataset before removing any duplicates or unknown compounds was 3748 compounds and drugs
+- Dataset after removing duplicates and unknown compound is currently at ? compounds and drugs
+   - ? BBB+
+   - ? BBB-
+   - ? entries having side effects and indications
 - Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 
 ## Unused Ideas
