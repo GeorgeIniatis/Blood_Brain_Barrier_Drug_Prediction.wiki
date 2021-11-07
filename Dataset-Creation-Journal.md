@@ -33,10 +33,10 @@
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
 - The dataset was sorted based on drug name
 - Dataset before removing any duplicates or unknown compounds was 3748 compounds and drugs
-- Dataset after removing duplicates and unknown compound is currently at ? compounds and drugs
-   - ? BBB+
-   - ? BBB-
-   - ? entries having side effects and indications
+- Dataset after removing duplicates and unknown compound is currently at 2417 compounds and drugs
+   - 1753 BBB+
+   - 664 BBB-
+   - 350 entries having side effects and indications
 - Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 
 ## Unused Ideas
