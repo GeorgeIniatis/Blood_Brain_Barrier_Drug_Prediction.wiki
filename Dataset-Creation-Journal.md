@@ -25,6 +25,7 @@
    - The resulting excel files produced from these searches can be found on the repo
    - PubMed API searches produced 15, manually verified, compounds and drugs (14 BBB-, 1 BBB+) from 35 matches
    - PubMed Central API searches produced 91, manually verified, compounds and drugs (91 BBB-) from 361 matches
+- Used [Springer Nature's API](https://dev.springernature.com/) to get abstracts, articles and journals and followed the same process
    - Springer Meta V2 API searches produced 42, manually verified, compounds and drugs (41 BBB-, 1 BBB+) from 108 matches
    - Springer Open access API searches produced 109, manually verified, compounds and drugs (106 BBB-, 3 BBB+) from 491 matches
 - Unknown and duplicate compounds and drugs were removed
