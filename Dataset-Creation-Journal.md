@@ -1,6 +1,6 @@
 ## Plan
 - Use all available datasets and augment them where necessary, calculating descriptors/etc
-- Use [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) and [Springer Nature's API](https://dev.springernature.com/) to gather BBB- compounds and drugs, that are potentially not in the datasets already found, in an effort to reduce the class imbalance
+- Use [PubMed's E-Utilities API](https://www.ncbi.nlm.nih.gov/books/NBK25501/) and [Springer Nature's API](https://dev.springernature.com/) to gather BBB- compounds and drugs, that are hopefully not already in the dataset, in an effort to reduce the class imbalance
 - Use a subset of descriptors as in the [Saber et al.](https://www.researchsquare.com/article/rs-29117/v1)
   - Which means essentially keeping only the SMILES format, the BBB permeability and the logBB when available from the different datasets found
 - Use the [PubChem API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest) to get the Name, PubChem_CID, MW, TPSA, XLogP, NHD, NHA, NRB for all compounds
