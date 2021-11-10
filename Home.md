@@ -12,6 +12,7 @@
 * [Report 3 (20/10/2021)](Report-3)
 * [Report 4 (28/10/2021)](Report-4)
 * [Report 5 (03/11/2021)](Report-5)
+* [Report 6 (10/11/2021)](Report-6)
 
 ## Other Files
 * [Time Log](Time-Log)
