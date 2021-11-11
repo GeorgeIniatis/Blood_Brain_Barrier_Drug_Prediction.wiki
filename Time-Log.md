@@ -163,7 +163,7 @@ Supervisor: Dr. Jake Lever
 
 ### 11 Nov 2021
 * *0.5 hour* Meeting with supervisor
-* *0.5 hour* SK-Learn tutorial
+* *1 hour* SK-Learn tutorial video. Wasn't really helpful
 * *3 hours* Datalore exploration
 
 
