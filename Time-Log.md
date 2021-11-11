@@ -159,6 +159,13 @@ Supervisor: Dr. Jake Lever
 ### 6 Nov 2021
 * *1 hour* Manually verifying searches
 
+## Week 8
+
+### 11 Nov 2021
+* *0.5 hour* Meeting with supervisor
+* *0.5 hour* SK-Learn tutorial
+* *3 hours* Datalore exploration
+
 
 
 
