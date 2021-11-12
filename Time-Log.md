@@ -166,6 +166,8 @@ Supervisor: Dr. Jake Lever
 * *1 hour* SK-Learn tutorial video. Wasn't really helpful
 * *3 hours* Datalore exploration
 
+### 12 Nov 2021
+* *1 hour* SK-Learn tutorial video. Extremely helpful
 
 
 
