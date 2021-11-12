@@ -2,7 +2,7 @@
 
 Mainly discussed the issues raised by the status report and did some brainstorming
 
-Shortly discussed about the Springer API findings and that it wasn't particularly easy due to incomplete documentation
+Shortly discussed about the Springer API findings and that it wasn't particularly easy due to its incomplete documentation
 
 I then mentioned that we are probably not going to need a relationship extraction library since I am done with all my searches.
 The supervisor then mentioned that he will let me know if he has some code that is worth pursuing further
