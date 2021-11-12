@@ -7,7 +7,7 @@
 * [Meeting 6 (04/11/2021)](Meeting-6)
 * [Meeting 7 (11/11/2021)](Meeting-7)
 
-## Status Reports
+## Status Reports (Sent before a meeting)
 * [Report 1 (06/10/2021)](Report-1)
 * [Report 2 (13/10/2021)](Report-2)
 * [Report 3 (20/10/2021)](Report-3)
