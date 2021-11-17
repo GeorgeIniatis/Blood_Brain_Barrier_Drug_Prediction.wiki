@@ -1,0 +1,3 @@
+- Not really much done this week
+- Looked at some really helpful Sk-Learn videos
+- Played around with Datalore (JetBrains tool similar to Jupyter Notebooks) and some data visualisations
