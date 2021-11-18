@@ -169,5 +169,11 @@ Supervisor: Dr. Jake Lever
 ### 12 Nov 2021
 * *2 hours* SK-Learn tutorial video. Extremely helpful
 
+## Week 9
+
+### 18 Nov 2021
+* *0.5 hour* Meeting with supervisor
+* *2 hours* Working on visualisations
+
 
 
