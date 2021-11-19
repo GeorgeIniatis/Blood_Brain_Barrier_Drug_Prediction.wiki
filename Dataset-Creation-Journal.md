@@ -28,7 +28,7 @@
 - Used [Springer Nature's API](https://dev.springernature.com/) to get abstracts, articles and journals and followed the same process
    - Springer Meta V2 API searches produced 42, manually verified, compounds and drugs (41 BBB-, 1 BBB+) from 108 matches
    - Springer Open access API searches produced 109, manually verified, compounds and drugs (106 BBB-, 3 BBB+) from 491 matches
-- Unknown and duplicate compounds and drugs were removed
+- Duplicates, unknown compounds and compounds without all chemical descriptors available were removed
 - Compounds and drugs that returned multiple PubChem_CIDs and SMILES were removed
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
 - The dataset was sorted based on drug name
