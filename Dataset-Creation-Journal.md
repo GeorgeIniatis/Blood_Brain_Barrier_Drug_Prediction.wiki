@@ -9,7 +9,7 @@
 - Recalculate BBB permeability as 1 for BBB+ and 0 for BBB- using the thresholds suggested by [Li et al.](https://pubs.acs.org/doi/10.1021/ci050135u)
   - BBB+ if LogBB >= -1
   - BBB- if LogBB < -1
-- Remove any duplicates and unknown compounds
+- Remove any duplicates, unknown compounds and compounds without all chemical descriptors available
 
 ## Process
 - Started with the [Singh et al.](https://www.sciencedirect.com/science/article/pii/S1093326319303547) dataset and added on top of it the [Zhao et al](https://pubs.acs.org/doi/10.1021/ci600312d), [Gao et al](https://academic.oup.com/bioinformatics/article/33/6/901/2623044), [Zhang et al](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0) datasets
@@ -33,10 +33,10 @@
 - The DOI of each academic paper was provided as source for compounds and drugs. When it wasn't available either a link to PubMed or PubMed Central was provided as the source
 - The dataset was sorted based on drug name
 - Dataset before removing any duplicates or unknown compounds was 3748 compounds and drugs
-- Dataset after removing duplicates and unknown compound is currently at 2417 compounds and drugs
-   - 1753 BBB+
-   - 664 BBB-
-   - 350 entries having side effects and indications
+- Dataset after removing duplicates and unknown compound is currently at 2396 compounds and drugs
+   - 1751 BBB+
+   - 645 BBB-
+   - 345 entries having side effects and indications
 - Noticed diminishing returns trend with each dataset added. Only a small number of new compounds and drugs were discovered
 
 ## Unused Ideas
