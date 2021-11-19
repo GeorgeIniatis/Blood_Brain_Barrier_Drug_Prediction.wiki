@@ -175,5 +175,8 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Meeting with supervisor
 * *2 hours* Working on visualisations
 
+### 19 Nov 2021
+* *3 hours* Datalore work 
+
 
 
