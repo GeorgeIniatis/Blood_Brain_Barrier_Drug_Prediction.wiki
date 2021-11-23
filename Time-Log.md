@@ -183,7 +183,8 @@ Supervisor: Dr. Jake Lever
 ## Week 10
 
 ### 23 Nov 2021
-* *2 hours* Datalore work and UMAP implementation
+* *1.5 hours* Datalore work and UMAP implementation
+* *1 hour* Model work
 
 
 
