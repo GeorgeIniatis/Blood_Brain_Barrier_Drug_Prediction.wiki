@@ -167,16 +167,23 @@ Supervisor: Dr. Jake Lever
 * *3 hours* Datalore exploration
 
 ### 12 Nov 2021
+* *0.5 hour* Writing meeting minutes and plan of action
 * *2 hours* SK-Learn tutorial video. Extremely helpful
 
 ## Week 9
 
 ### 18 Nov 2021
 * *0.5 hour* Meeting with supervisor
+* *0.5 hour* Writing meeting minutes and plan of action
 * *2 hours* Working on visualisations
 
 ### 19 Nov 2021
 * *3 hours* Datalore work 
+
+## Week 10
+
+### 23 Nov 2021
+* *2 hours* Datalore work and UMAP implementation
 
 
 
