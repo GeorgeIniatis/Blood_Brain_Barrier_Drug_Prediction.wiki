@@ -1,7 +1,6 @@
 - [Datalore Static Copy](https://datalore.jetbrains.com/view/notebook/m4eB6bbbxZiNkD3AyMym6t)
 - Created a Logistic Regression model for chemical descriptors
-- Created 3D visualisations for PCA and TSNE
-- Created UMAP visualisations
+- Created 3D visualisations for PCA, TSNE and UMAP
 - Questions/Topics to discuss
    - When using cross validation do I need to further evaluate my data using an independent test set?
    - What metric should I try to optimise? Precision, Recall, F1 Score
