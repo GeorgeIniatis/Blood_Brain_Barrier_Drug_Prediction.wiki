@@ -185,6 +185,8 @@ Supervisor: Dr. Jake Lever
 ### 23 Nov 2021
 * *1.5 hours* Datalore work and UMAP implementation
 * *1 hour* Model work
+* *1 hour* Looking at metrics
+
 
 
 
