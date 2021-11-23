@@ -1,4 +1,4 @@
-- [Datalore Link](https://datalore.jetbrains.com/notebook/IczIzzNdfezZefWuhmeMRx/D9Y5hyorcCW5ScYTdMTeab/)
+- [Datalore Static Copy](https://datalore.jetbrains.com/view/notebook/m4eB6bbbxZiNkD3AyMym6t)
 - Created a Logistic Regression model for chemical descriptors
 - Created 3D visualisations for PCA and TSNE
 - Created UMAP visualisations
