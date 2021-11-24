@@ -187,6 +187,9 @@ Supervisor: Dr. Jake Lever
 * *1 hour* Model work
 * *1 hour* Looking at metrics
 
+### 24 Nov 2021
+* *0.5 hour* Meeting with supervisor
+
 
 
 
