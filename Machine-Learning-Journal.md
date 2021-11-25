@@ -33,7 +33,25 @@
 - Regression:
    - TBD
 
+## Metrics
+- Don't rely on just one metric as it can lead to extremely wrong conclusions about the model's performance
+- Sensitivity/Recall:
+   - How many of the actual positives are labelled as positive by our model
+   - tp / (tp/fn)
+- Precision: 
+   - How many of positive predictions were actually true
+   - tp / (tp/fp)
+- Specificity:
+   - How many of the actual negatives are labelled as negative by our model
+   - tn / (tn/fp)
+- F1 Score:
+   - Mean of precision and recall
+   - Other versions that add more/less weight to precision or recall
+- ROC?
+- AUC?
 
 ## Common Practices
-- Use cross validation to find the best hyperparameters for our models
-- A testing set will be used to reach appropriate conclusions
+- Data will be scaled
+- Cross validation will be used to find the best hyperparameters for our models
+- Multiple metrics will be reported for each of our models
+- The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions
