@@ -23,6 +23,7 @@
 * [Time Log](Time-Log)
 * [Research Journal](Research-Journal)
 * [Dataset Creation Journal](Dataset-Creation-Journal)
+* [Machine Learning Journal](Machine-Learning-Journal)
 * [Dissertation topics and ideas](Dissertation-topics-and-ideas)
 
 ## References
