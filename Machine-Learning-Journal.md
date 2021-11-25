@@ -11,7 +11,6 @@
    - For regression models a subset of the dataset will be used, those entries with LogBB available, again excluding the entries used in the Test set
 
 
-    
 ### Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
 - Only classification models
 - Three different model categories:
@@ -25,7 +24,8 @@
     - For category 2 a subset of the dataset will be used, those entries that have Side Effects and Indicators available, again excluding the entries used in the Test set
     - For category 3 the same Training set as category 2 will be used
 
-### Models:
+
+### Models
 - Classification:
    - Logistic Regression
    - SVM
