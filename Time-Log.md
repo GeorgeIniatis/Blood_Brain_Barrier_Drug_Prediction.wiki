@@ -191,6 +191,9 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Meeting with supervisor
 * *0.5 hour* Writing meeting minutes and plan of action
 
+### 25 Nov 2021
+* *2 hours* Brainstorming about the model categories and splitting data into test sets
+
 
 
 
