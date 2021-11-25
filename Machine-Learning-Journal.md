@@ -1,5 +1,3 @@
-## Plan
-
 ### Experiment 1: Chemical Descriptors Classification vs Chemical Descriptors Regression
 - Classification models will make use of the Class as the label
 - Regression models will make use of the LogBB as the label
