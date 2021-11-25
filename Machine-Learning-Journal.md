@@ -1,4 +1,4 @@
-### Experiment 1: Chemical Descriptors Classification vs Chemical Descriptors Regression
+## Experiment 1: Chemical Descriptors Classification vs Chemical Descriptors Regression
 - Classification models will make use of the Class as the label
 - Regression models will make use of the LogBB as the label
 - Test set:
@@ -9,7 +9,7 @@
    - For regression models a subset of the dataset will be used, those entries with LogBB available, again excluding the entries used in the Test set
 
 
-### Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
+## Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
 - Only classification models
 - Three different model categories:
    - Category 1: Models with just the Chemical Descriptors used as features
@@ -23,7 +23,7 @@
     - For category 3 the same Training set as category 2 will be used
 
 
-### Models
+## Models
 - Classification:
    - Logistic Regression
    - SVM
@@ -34,6 +34,6 @@
    - TBD
 
 
-### Common Practices
+## Common Practices
 - Use cross validation to find the best hyperparameters for our models
 - A testing set will be used to reach appropriate conclusions
