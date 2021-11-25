@@ -36,6 +36,6 @@
    - TBD
 
 
-### Common practices between the two experiments
+### Common Practices
 - Use cross validation to find the best hyperparameters for our models
 - A testing set will be used to reach appropriate conclusions
