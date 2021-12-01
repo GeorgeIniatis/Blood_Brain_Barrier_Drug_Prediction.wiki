@@ -1,0 +1,6 @@
+- Created the [Machine Learning Journal](Machine-Learning-Journal) just to organise my thoughts
+- Did not have a chance to look at Relation Extraction code sent over
+- Read documents sent (Extremely useful)
+- Questions/Topics to discuss
+   - Expectations of Xmas break
+   - Feature selection and engineering resources
