@@ -195,5 +195,9 @@ Supervisor: Dr. Jake Lever
 * *2 hours* Brainstorming about the model categories and splitting data into test sets
 * *2 hours* Brainstorming and writing the Machine Learning Journal
 
+## Week 11
 
+### 2 Dec 2021
+* *0.5 hour* Meeting with supervisor
+* *0.5 hour* Writing meeting minutes and plan of action
 
