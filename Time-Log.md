@@ -201,3 +201,8 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Meeting with supervisor
 * *0.5 hour* Writing meeting minutes and plan of action
 
+## Week 12
+
+### 7 Dec 2021
+* *2 hours* Project information session
+
