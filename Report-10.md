@@ -11,7 +11,7 @@ This project aims to gather publicly available data on drugs known to cross into
 
 ## Progress
 - Read 5 academic papers discussing how other people have solved the same problem using a variety of strategies and methods. 
-   - Summarised in the [Research Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Research-Journal)
+   - Summarised in the **[Research Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Research-Journal)**
 - Created the dataset
    - Used a very small subset of important chemical descriptors as well as the drug/compound side effects and indications
    - Chemical descriptors were retrieved from PubChem
