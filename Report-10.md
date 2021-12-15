@@ -64,5 +64,5 @@ This project aims to gather publicly available data on drugs known to cross into
    - Deliverable: Data and statistics gather after using multiple evaluation techniques to check the robustness of our models
 - Week 5-6: Produce a system that makes use of the best performing models
    - Deliverable: At the very least a notebook 
-- Week 6-10: Writing Dissertation
+- Week 7-10: Writing Dissertation
    - Deliverable: First draft submitted to supervisor two weeks before the deadline
