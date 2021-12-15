@@ -20,6 +20,7 @@
 * [Report 7 (17/11/2021)](Report-7)
 * [Report 8 (23/11/2021)](Report-8)
 * [Report 9 (01/12/2021)](Report-9)
+* [Report 10 (15/12/2021) - End of Semester 1](Report-10)
 
 ## Other Files
 * [Time Log](Time-Log)
