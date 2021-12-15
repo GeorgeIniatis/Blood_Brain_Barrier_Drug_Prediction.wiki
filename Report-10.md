@@ -10,15 +10,24 @@ The brain is surrounded by a permeable boundary that prevents many pathogens fro
 This project aims to gather publicly available data on drugs known to cross into the brain and those that cannot and place them into a new dataset. Then using this newly created dataset, build a machine learning system that uses a drug’s chemical structure to predict whether it can pass the blood-brain barrier.
 
 ## Progress
-- Read 5 academic papers discussing how other people have solved the same problem using a variety of strategies and methods. Summarised in the [Research Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Research-Journal)
-- Created the dataset. Whole process in detail can be found in the [Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal)
-
-- Created a small Datalore notebook(Jetbrains equivalent of Jupyter Notebooks) to do some data exploration, produce some plots and build my models. [Link](https://datalore.jetbrains.com/notebook/IczIzzNdfezZefWuhmeMRx/D9Y5hyorcCW5ScYTdMTeab/)
-
-Built the dataset
-Decide to use a very small subset of chemical descriptors
-Add the different sources of data
-
+- Read 5 academic papers discussing how other people have solved the same problem using a variety of strategies and methods. 
+   - Summarised in the [Research Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Research-Journal)
+- Created the dataset
+   - Used a very small subset of important chemical descriptors as well as the drug/compound side effects and indications
+   - Chemical descriptors were retrieved from PubChem
+   - Side effects and indications were retrieved from SIDER
+   - Used the datasets already discovered in the background research and augmented them where necessary, calculating descriptors, finding side effects, etc
+   - Used the APIs offered by PubMed and Springer to add even more compounds and drugs to our dataset. Mainly those that cannot pass into the brain to correct the class imbalance discovered early on
+   - Whole process in detail can be found in the [Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal)
+- Laid out experiments to be conducted
+   - Experiment 1: Chemical Descriptors Classification vs Chemical Descriptors Regression
+   - Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
+   - More details can be found in the [Machine Learning Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Machine-Learning-Journal)
+- Created a Datalore notebook(JetBrains equivalent of Jupyter Notebooks) to do some data exploration, produce plots and build the ML models.
+   - Splitted our dataset into subsets based on the experiments mentioned
+   - Produced PCA, TSNE and UMAP plots 
+   - Built a very basic Logistic Regression model
+   - [Notebook Link](https://datalore.jetbrains.com/notebook/IczIzzNdfezZefWuhmeMRx/D9Y5hyorcCW5ScYTdMTeab/)
 
 
 ## Problems and risks
