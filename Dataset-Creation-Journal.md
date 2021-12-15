@@ -58,5 +58,7 @@
    - Had to repopulate the whole dataset which took a couple of hours
  - While performing automated google searches, after roughly 100 search results were retrieved, a 429: Too many requests error would pop up. Possibly caused by a website discovering a bot was being used to scrape data
    - Multiple queries were used to gather as much data as possible until that error was thrown
+   - In the end we decided againt directly using Google Searches and made use of the APIs offered by PubMed and Springer for a more targeted approach
+
 
 
