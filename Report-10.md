@@ -57,4 +57,12 @@ This project aims to gather publicly available data on drugs known to cross into
 - The matches returned from the APIs offered by PubMed and Spriner had to be manually verified. Any human validated data is bound to have at least a few errors
 
 ## Plan
-*[Time plan, in roughly weekly to monthly blocks, up until submission week]*
+### Semester 2
+- Week 1-2: Developing all the models
+   - Deliverable: A variety of models for our different experiments
+- Week 3-4: Comparing/Evaluating the models
+   - Deliverable: Data and statistics gather after using multiple evaluation techniques to check the robustness of our models
+- Week 5-6: Produce a system that makes use of the best performing models
+   - Deliverable: At the very least a notebook 
+- Week 6-10: Writing Dissertation
+   - Deliverable: First draft submitted to supervisor two weeks before the deadline
