@@ -23,7 +23,7 @@ This project aims to gather publicly available data on drugs known to cross into
    - Experiment 1: Chemical Descriptors Classification vs Chemical Descriptors Regression
    - Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
    - More details can be found in the [Machine Learning Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Machine-Learning-Journal)
-- Created a Datalore notebook(JetBrains equivalent of Jupyter Notebooks) to do some data exploration, produce plots and build the ML models.
+- Created a Datalore notebook (JetBrains equivalent of Jupyter Notebooks) to do some data exploration, produce plots and build the ML models.
    - Splitted our dataset into subsets based on the experiments mentioned
    - Produced PCA, TSNE and UMAP plots 
    - Built a very basic Logistic Regression model
