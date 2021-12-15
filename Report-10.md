@@ -37,17 +37,15 @@ Add the different sources of data
    - Multiple queries were used to gather as much data as possible until that error was thrown
    - In the end we decided againt directly using Google Searches and made use of the APIs offered by PubMed and Springer for a more targeted approach
 
-#### General Problem
+#### General Problems
 - First time working with Machine Learning in such depth
    - The Machine Learning course definetely helped 
    - Watched multiple scikit-learn and ML tutorials to get up to speed
 
 
 ### Risks
-- A large percentage of the dataset includes previous datasets created by other researches. Therefore our current dataset is as good as those it has built upon
-- 
-Some data validation required human check which could have added errors into the dataset
-
+- A large percentage of the dataset is made up of previous datasets created by other researchers. Therefore our current dataset is as good as those it has built upon
+- The matches returned from the APIs offered by PubMed and Spriner had to be manually verified. Any human validated data is bound to have at least a few errors
 
 ## Plan
 *[Time plan, in roughly weekly to monthly blocks, up until submission week]*
