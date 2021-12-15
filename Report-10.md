@@ -11,28 +11,28 @@ This project aims to gather publicly available data on drugs known to cross into
 
 ## Progress
 - Read 5 academic papers discussing how other people have solved the same problem using a variety of strategies and methods. 
-   - Summarised in the **[Research Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Research-Journal)**
+   - Summarised in the [Research Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Research-Journal)
 - Created the dataset
    - Used a very small subset of important chemical descriptors as well as the drug/compound side effects and indications
    - Chemical descriptors were retrieved from PubChem
    - Side effects and indications were retrieved from SIDER
    - Used the datasets already discovered in the background research and augmented them where necessary, calculating descriptors, finding side effects, etc
    - Used the APIs offered by PubMed and Springer to add even more compounds and drugs to our dataset. Mainly those that cannot pass into the brain to correct the class imbalance discovered early on
-   - Whole process in detail can be found in the **[Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal)**
+   - Whole process in detail can be found in the [Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal)
 - Laid out experiments to be conducted
    - Experiment 1: Chemical Descriptors Classification vs Chemical Descriptors Regression
    - Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
-   - More details can be found in the **[Machine Learning Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Machine-Learning-Journal)**
+   - More details can be found in the [Machine Learning Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Machine-Learning-Journal)
 - Created a Datalore notebook (JetBrains equivalent of Jupyter Notebooks) to do some data exploration, produce plots and build the ML models.
    - Splitted our dataset into subsets based on the experiments mentioned
    - Produced PCA, TSNE and UMAP plots 
    - Built a very basic Logistic Regression model
-   - **[Notebook Link](https://datalore.jetbrains.com/notebook/IczIzzNdfezZefWuhmeMRx/D9Y5hyorcCW5ScYTdMTeab/)**
+   - [Notebook Link](https://datalore.jetbrains.com/notebook/IczIzzNdfezZefWuhmeMRx/D9Y5hyorcCW5ScYTdMTeab/)
 
 
 ## Problems and risks
 ### Problems
-#### Dataset Problems (Copied directly from the **[Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal)**)
+#### Dataset Problems (Copied directly from the [Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal))
 - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
    - Solved using POST requests to the PubChem API as suggested by the documentation
 - Complexity issues. Algorithms taking too long to run
