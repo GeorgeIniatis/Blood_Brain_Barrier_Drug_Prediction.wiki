@@ -32,13 +32,13 @@ This project aims to gather publicly available data on drugs known to cross into
 
 ## Problems and risks
 ### Problems
-#### Dataset Problems (Copied directly from the [Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal))
+#### Dataset Problems (Copied directly from the  [Dataset Creation Journal](https://github.com/GeorgeIniatis/Blood_Brain_Barrier_Drug_Prediction/wiki/Dataset-Creation-Journal))
 - Some SMILES include special characters (/,\) that even when URL encoded alter the SMILES itself. 
    - Solved using POST requests to the PubChem API as suggested by the documentation
 - Complexity issues. Algorithms taking too long to run
    - Solved using code refactoring, reformats and making use of binary searches where possible
 - Discovered a bug with one of the functions, get_pubchem_cid_and_smiles_using_name
-   - Only affected the entries associated with the [Gao et al.](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
+   - Only affected the entries associated with the  [Gao et al.](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) datasets
    - Some drug names can have multiple SMILES associated with them and the bug caused the function to only retrieve the first SMILES available
    - Fixed through some code refactoring. The titles of the compounds retrieved by PubChem would also be returned and compared with the drug name we are currently searching. If we find a match we return that specific compound CID and SMILES
    - Had to repopulate the whole dataset which took a couple of hours
