@@ -206,3 +206,8 @@ Supervisor: Dr. Jake Lever
 ### 7 Dec 2021
 * *2 hours* Project information session
 
+## Week 13
+
+### 15 Dec 2021
+* *2 hours* End of Semester 1 Status Report
+
