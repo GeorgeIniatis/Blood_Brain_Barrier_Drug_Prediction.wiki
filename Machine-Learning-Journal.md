@@ -47,8 +47,14 @@
 - F1 Score:
    - Mean of precision and recall
    - Other versions that add more/less weight to precision or recall
-- ROC?
-- AUC?
+- ROC curce & AUC
+- PR curve (Better for class imbalance)
+- Matthews correlation coefficient
+- What do we care about most? False Positives or False Negatives?
+
+## Evaluation
+- Test sets for each experiment
+- Y Scrambling
 
 ## Common Practices
 - Data will be scaled
@@ -56,3 +62,10 @@
 - Multiple metrics will be reported for each of our models
 - The models will take the class imbalance into account
 - The testing sets will be stratified, preserving the class imbalance and will be used to reach appropriate conclusions
+
+## Things to Investigate Further
+- Regularisation
+- Feature selection
+- Lasso Regression + Rich Regression = Elastic Net
+- Pearson correlation
+- Chi square correlation
