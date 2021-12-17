@@ -53,7 +53,7 @@
 - What do we care about most? False Positives or False Negatives?
 
 ## Evaluation
-- Test sets for each experiment
+- Test set for each experiment
 - Y Scrambling
 
 ## Common Practices
