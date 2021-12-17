@@ -1,4 +1,5 @@
 - LogBB threshold used
+- Mention that there is some debate on the chemical descriptos and how they are calculated. Decided to use PubChem for all descriptors
 - The nature of the problem itself. Binary or regression
 - Clearly explain where we got out data, what we collected and how we processed them
 - Clearly explain how the models were created and how they were validated and evaluated. What methods were used
