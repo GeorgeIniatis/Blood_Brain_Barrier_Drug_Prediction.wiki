@@ -1,5 +1,7 @@
 - LogBB threshold used
 - Mention that there is some debate on the chemical descriptos and how they are calculated. Decided to use PubChem for all descriptors
+- Mention that Automated Google Searches were too noisy. Decided to use a more targeted approach
+- Do our experiments confirm the conclusions reached by Zhao et al.?
 - The nature of the problem itself. Binary or regression
 - Clearly explain where we got out data, what we collected and how we processed them
 - Clearly explain how the models were created and how they were validated and evaluated. What methods were used
