@@ -31,8 +31,8 @@ These are usually sent before a meeting, except in the case of Report 10
 * [Dissertation topics and ideas](Dissertation-topics-and-ideas)
 
 ## References
-* [Singh et al.](https://www.sciencedirect.com/science/article/pii/S1093326319303547)(A classification model for blood brain barrier penetration)
-* [Saber et al. (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)](https://www.researchsquare.com/article/rs-29117/v1)
-* [Zhao et al. (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)](https://pubs.acs.org/doi/10.1021/ci600312d)
-* [Gao et al. (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)](https://academic.oup.com/bioinformatics/article/33/6/901/2623044)
-* [Zhang et al. (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0)
+* [Singh et al.](https://www.sciencedirect.com/science/article/pii/S1093326319303547) (A classification model for blood brain barrier penetration)
+* [Saber et al.](https://www.researchsquare.com/article/rs-29117/v1) (A machine learning model for the prediction of drug permeability across the Blood-Brain Barrier: a comparative approach)
+* [Zhao et al.](https://pubs.acs.org/doi/10.1021/ci600312d) (Predicting Penetration Across the Blood-Brain Barrier from Simple Descriptors and Fragmentation Schemes)
+* [Gao et al.](https://academic.oup.com/bioinformatics/article/33/6/901/2623044) (Predict drug permeability to blood–brain-barrier from clinical phenotypes drug side effects and drug indications)
+* [Zhang et al.](https://link.springer.com/article/10.1007%2Fs11095-008-9609-0) (QSAR Modelling of the Blood–Brain Barrier Permeability for Diverse Organic Compounds)
