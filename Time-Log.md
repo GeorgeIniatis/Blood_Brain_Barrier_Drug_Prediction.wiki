@@ -211,3 +211,6 @@ Supervisor: Dr. Jake Lever
 ### 15 Dec 2021
 * *2 hours* End of Semester 1 Status Report
 
+### 19 Dec 2021
+* *1 hour* Datalore work
+
