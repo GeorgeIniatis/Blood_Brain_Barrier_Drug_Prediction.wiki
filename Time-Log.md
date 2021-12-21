@@ -214,3 +214,6 @@ Supervisor: Dr. Jake Lever
 ### 19 Dec 2021
 * *1 hour* Datalore work
 
+### 20 Dec 2021
+* *1 hour* Brainstorming about models
+
