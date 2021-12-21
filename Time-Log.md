@@ -217,3 +217,6 @@ Supervisor: Dr. Jake Lever
 ### 20 Dec 2021
 * *1 hour* Brainstorming about models
 
+### 21 Dec 2021
+* *2 hours* Model work
+
