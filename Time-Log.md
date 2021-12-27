@@ -225,3 +225,9 @@ Supervisor: Dr. Jake Lever
 ### 22 Dec 2021
 * *1.5 hours* Model work and RFECV
 
+### 23 Dec 2021
+* *1.5 hours* Model work
+
+## Week 15
+
+
