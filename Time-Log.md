@@ -230,4 +230,5 @@ Supervisor: Dr. Jake Lever
 
 ## Week 15
 
-
+### 27 Dec 2021
+* *2 hours* Model work
