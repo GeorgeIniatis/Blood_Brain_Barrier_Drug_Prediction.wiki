@@ -232,3 +232,12 @@ Supervisor: Dr. Jake Lever
 
 ### 27 Dec 2021
 * *2 hours* Model work
+
+### 28 Dec 2021
+* *0.5 hour* Read ML columns
+
+### 29 Dec 2021
+* *0.5 hour* Went through the research journal
+
+### 30 Dec 2021
+* *2 hours* Model work
