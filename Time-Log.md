@@ -241,3 +241,6 @@ Supervisor: Dr. Jake Lever
 
 ### 30 Dec 2021
 * *2 hours* Model work
+
+### 31 Dec 2021
+* *2 hours* Model work
