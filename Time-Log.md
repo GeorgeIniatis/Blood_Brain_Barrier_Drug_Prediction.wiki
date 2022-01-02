@@ -244,3 +244,6 @@ Supervisor: Dr. Jake Lever
 
 ### 31 Dec 2021
 * *2 hours* Model work
+
+### 02 Jan 2022
+* *0.5 hour* Plotly
