@@ -206,13 +206,15 @@ Supervisor: Dr. Jake Lever
 ### 7 Dec 2021
 * *2 hours* Project information session
 
-## Break
+## Week 13
 
 ### 15 Dec 2021
 * *2 hours* End of Semester 1 Status Report
 
 ### 19 Dec 2021
 * *1 hour* Datalore work
+
+## Week 14
 
 ### 20 Dec 2021
 * *1 hour* Brainstorming about models
@@ -225,6 +227,8 @@ Supervisor: Dr. Jake Lever
 
 ### 23 Dec 2021
 * *1.5 hours* Model work
+
+## Week 15
 
 ### 27 Dec 2021
 * *2 hours* Model work
