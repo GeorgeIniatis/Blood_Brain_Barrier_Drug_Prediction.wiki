@@ -247,3 +247,9 @@ Supervisor: Dr. Jake Lever
 
 ### 02 Jan 2022
 * *0.5 hour* Plotly
+
+## Week 16
+
+### 06 Jan 2022
+* *2 hours* Model work and reading articles
+
