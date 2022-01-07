@@ -253,3 +253,6 @@ Supervisor: Dr. Jake Lever
 ### 06 Jan 2022
 * *2 hours* Model work and reading articles
 
+### 07 Jan 2022
+* *1.5 hours* Y-Scrambling
+
