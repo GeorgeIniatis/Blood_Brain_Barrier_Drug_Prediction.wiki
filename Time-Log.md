@@ -258,6 +258,7 @@ Supervisor: Dr. Jake Lever
 
 ### 08 Jan 2022
 * *2.5 hours* Y-Scrambling and Code Refactoring
+* *1 hour* Creating tables
 
 
 
