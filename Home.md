@@ -1,4 +1,5 @@
 ## Meeting Minutes & Action Plans
+Semester 1:
 * [Meeting 1 (30/09/2021)](Meeting-1)
 * [Meeting 2 (07/10/2021)](Meeting-2)
 * [Meeting 3 (14/10/2021)](Meeting-3)
@@ -9,6 +10,7 @@
 * [Meeting 8 (18/11/2021)](Meeting-8)
 * [Meeting 9 (24/11/2021)](Meeting-9)
 * [Meeting 10 (02/12/2021)](Meeting-10)
+Semester 2:
 
 ## Status Reports 
 These are usually sent before a meeting, except in the case of Report 10
