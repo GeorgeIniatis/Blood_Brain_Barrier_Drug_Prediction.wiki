@@ -15,6 +15,7 @@ Semester 2:
 
 ## Status Reports 
 These are usually sent before a meeting, except in the case of Report 10
+
 Semester 1: 
 * [Report 1 (06/10/2021)](Report-1)
 * [Report 2 (13/10/2021)](Report-2)
@@ -26,6 +27,8 @@ Semester 1:
 * [Report 8 (23/11/2021)](Report-8)
 * [Report 9 (01/12/2021)](Report-9)
 * [Report 10 (15/12/2021) - End of Semester 1](Report-10)
+
+Semester 2:
 
 ## Other Files
 * [Time Log](Time-Log)
