@@ -263,6 +263,11 @@ Supervisor: Dr. Jake Lever
 ### 09 Jan 2022
 * *2.5 hours* Permutation Testing and Code Refactoring
 
+## Week 17
+
+### 10 Jan 2022
+* *2 hours* Permutation Testing and Creating Tables
+
 
 
 
