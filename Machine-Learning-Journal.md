@@ -1,60 +1,64 @@
-## Experiment 1: Try to build Classification models using Chemical Descriptors
+## Experiment 1: Try to build Classification models
 - Classification models will make use of the Class as the label
-- Regression models will make use of the LogBB as the label
-- Test set:
-   - Will be used to compare the best classification model against the best regression model and to reach a conclusion
-   - 20% subset of dataset entries that have LogBB and Class available. This is to allow us to use compare the performance of the two categories using the same set
-- Training sets:
-   - For classification models the whole dataset will be used, excluding the entries used in the Test set
-   - For regression models a subset of the dataset will be used, those entries with LogBB available, again excluding the entries used in the Test set
-
-## Experiment 2: Does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?
-- Only classification models
-- Three different model categories:
+- Two different model categories:
    - Category 1: Models with just the Chemical Descriptors used as features
-   - Category 2: Models  with just the Side Effects and Indicators used as features
-   - Category 3: Models with Chemical Descriptors and Side Effects and Indicators used as features
-- Test set:
-    - 20% subset of the dataset entries that have Chemical Descriptors and Side Effects and Indicators. This is to allow us to use compare the performance of the three categories using the same set
+   - Category 2: Models with Chemical Descriptors and Side Effects and Indicators used as features (oes the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?)
 - Training sets:
     - For category 1 the whole dataset will be used, excluding the entries used in the Test set
     - For category 2 a subset of the dataset will be used, those entries that have Side Effects and Indicators available, again excluding the entries used in the Test set
-    - For category 3 the same Training set as category 2 will be used
+- Test set:
+    - Will be used to compare the models against against each other
+    - 20% subset of the dataset entries that have Chemical Descriptors and Side Effects and Indicators. This is to allow us to use compare the performance of the two different categories of models using the same test set
 
-## Experiment 3: Try to build Regression models using Chemical Descriptors 
+## Experiment 2: Try to build Regression models using Chemical Descriptors 
+- Regression models will make use of the LogBB as the label
+- Training set:
+    - A subset of the dataset will be used, those entries that have LogBB available, again excluding the entries used in the Test set
+- Test set:
+    - Will be used to compare the models against against each other
+    - 20% subset of the training set
+
 
 ## Models
 - Classification:
+   - Dummy Classifier
    - Logistic Regression
-   - SVM
-   - Random Forest
-   - K-Nearest Neighbours (Will most likely run into the same problems as TSNE, PCA, UMAP) 
-   - K-Means?
+   - Support Vector Classifier
+   - K-Nearest Neighbour Classifier
+   - Random Forest Classifier
+   - Decision Tree Classifier
+   - Stochastic Gradient Descent Classifier
 - Regression:
-   - TBD
+   - Dummy Regressor
+   - Linear Regression
+   - Support Vector Regression
+   - K-Nearest Neighbour Regressor
+   - Random Forest Regressor
+   - Decision Tree Regressor
+   - Stochastic Gradient Descent Regressor
 
 ## Metrics
-- Don't rely on just one metric as it can lead to extremely wrong conclusions about the model's performance
-- Sensitivity/Recall:
-   - How many of the actual positives are labelled as positive by our model
-   - tp / (tp/fn)
-- Precision: 
-   - How many of positive predictions were actually true
-   - tp / (tp/fp)
-- Specificity:
-   - How many of the actual negatives are labelled as negative by our model
-   - tn / (tn/fp)
-- F1 Score:
-   - Mean of precision and recall
-   - Other versions that add more/less weight to precision or recall
-- ROC curce & AUC
-- PR curve (Better for class imbalance)
-- Matthews correlation coefficient
-- What do we care about most? False Positives or False Negatives?
+- Will not rely on just one metric as it can lead to extremely wrong conclusions about the model's performance
+- Classification Models
+   - Sensitivity/Recall:
+     - How many of the actual positives are labelled as positive by our model
+     - tp / (tp/fn)
+   - Precision: 
+     - How many of positive predictions were actually true
+     - tp / (tp/fp)
+   - F1 Score:
+     - Mean of precision and recall
+     - Other versions that add more/less weight to precision or recall
+   - Matthews correlation coefficient
+   - Others that could be used:
+     - ROC curce & AUC
+     - PR curve (Better for class imbalance)
+   - What do we care about most? False Positives or False Negatives?
 
 ## Evaluation
+- Dummy models
 - Test set for each experiment
-- Y Scrambling
+- Permutation testing
 
 ## Common Practices
 - Data will be scaled
