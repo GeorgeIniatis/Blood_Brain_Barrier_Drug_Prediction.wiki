@@ -65,6 +65,7 @@
 
 ## Common Practices
 - Data will be scaled
+- Some data exploration will be performed
 - Cross validation will be used to find the best hyperparameters for our models
 - Multiple metrics will be reported for each of our models
 - The models will take the class imbalance into account
