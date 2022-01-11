@@ -54,11 +54,14 @@
      - ROC curce & AUC
      - PR curve (Better for class imbalance)
    - What do we care about most? False Positives or False Negatives?
+- Regression Models
+   - Negated Mean Absolute Error
+   - R2 
 
 ## Evaluation
 - Dummy models
 - Test set for each experiment
-- Permutation testing
+- Permutation testing for model robustness
 
 ## Common Practices
 - Data will be scaled
