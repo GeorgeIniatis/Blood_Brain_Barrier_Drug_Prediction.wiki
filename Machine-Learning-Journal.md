@@ -18,6 +18,8 @@
     - Will be used to compare the models against against each other
     - 20% subset of the training set
 
+## Experiment 3: Try to find the most relevant Side Effects and Indications
+- Using RFECV
 
 ## Models
 - Classification:
