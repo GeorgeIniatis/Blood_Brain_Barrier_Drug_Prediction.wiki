@@ -268,6 +268,9 @@ Supervisor: Dr. Jake Lever
 ### 10 Jan 2022
 * *2 hours* Permutation Testing and Creating Tables
 
+### 11 Jan 2022
+* *1 hour* Updating ML journal
+
 
 
 
