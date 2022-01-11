@@ -5,5 +5,4 @@
    - Evaluated using Dummy Models, a Test Set, and Permutation Testing
    - Collected metrics and all relevant information into tables
 - Questions/Topics to discuss
-   - Is there a way to compare the regression models against the classification ones. (By possibly converting the logBB into a binary 1 or 0)
    - Should i change the models' threshold in order to manipulate precision and recall?
