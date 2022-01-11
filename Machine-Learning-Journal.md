@@ -10,7 +10,7 @@
     - Will be used to compare the models against against each other
     - 20% subset of the dataset entries that have Chemical Descriptors and Side Effects and Indicators. This is to allow us to use compare the performance of the two different categories of models using the same test set
 
-## Experiment 2: Try to build Regression models using Chemical Descriptors 
+## Experiment 2: Try to build Regression models 
 - Regression models will make use of the LogBB as the label
 - Training set:
     - A subset of the dataset will be used, those entries that have LogBB available, again excluding the entries used in the Test set
