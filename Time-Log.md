@@ -271,6 +271,8 @@ Supervisor: Dr. Jake Lever
 ### 11 Jan 2022
 * *1 hour* Updating ML journal
 
-
+### 12 Jan 2022
+* *0.5 hour* Meeting with supervisor
+* *0.5 hour* Writing meeting minutes and plan of action
 
 
