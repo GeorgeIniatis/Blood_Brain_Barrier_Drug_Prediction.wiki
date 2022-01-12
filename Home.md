@@ -12,6 +12,7 @@ Semester 1:
 * [Meeting 10 (02/12/2021)](Meeting-10)
 
 Semester 2:
+* [Meeting 11 (12/01/2022)](Meeting-11)
 
 ## Status Reports 
 These are usually sent before a meeting, except in the case of Report 10
