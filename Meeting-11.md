@@ -6,9 +6,9 @@ Q: Should the classification models achieve any particular F1 score?
 
 Q: Should the model's threshold be changed to manipulate precision and recall?
 * Not necessary
-* Make the model's score transparent to people (Confidence score)
+* Make the model's score transparent to potential users (Confidence score)
 
-Q: Should metrics be used for the regression models?
+Q: Should more metrics be used for the regression models?
 * The metrics used already are reasonable
 * Calculating the performance of regression models is not as straightforward as for the classification ones
 
