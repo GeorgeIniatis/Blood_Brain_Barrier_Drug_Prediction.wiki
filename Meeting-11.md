@@ -2,7 +2,7 @@
 This meeting focused on Q/A 
 
 Q: Should the classification models achieve any particular F1 score?
-* There is not a score to aim for
+* There is not a set score to aim for
 
 Q: Should the model's threshold be changed to manipulate precision and recall?
 * Not necessary
