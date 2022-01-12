@@ -13,5 +13,5 @@ Q: Should more metrics be used for the regression models?
 * Calculating the performance of regression models is not as straightforward as for the classification ones
 
 ## Action Plan
-* Have a look at Side Effects and Indications Ranking. Would be nice to show ranking of them.
+* Have a look at Side Effects and Indications Ranking. Would be nice to show top 10.
 * Potentially create a simple web app using streamlit or shiny
