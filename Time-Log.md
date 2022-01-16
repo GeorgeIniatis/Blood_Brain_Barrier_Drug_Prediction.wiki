@@ -281,4 +281,7 @@ Supervisor: Dr. Jake Lever
 ### 14 Jan 2022
 * *2 hours* Streamlit app progress
 
+### 15 Jan 2022
+* *3.5 hours* Streamlit app work
+
 
