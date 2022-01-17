@@ -275,13 +275,17 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Meeting with supervisor
 * *0.5 hour* Writing meeting minutes and plan of action
 
-### 13 Jan 2022
+### 14 Jan 2022
 * *1.0 hour* Streamlit application basics setup
 
-### 14 Jan 2022
+### 15 Jan 2022
 * *2 hours* Streamlit app progress
 
-### 15 Jan 2022
+### 16 Jan 2022
 * *4 hours* Streamlit app work
+
+## Week 18
+### 17 Jan 2022
+* *4.5 hours* Streamlit app work
 
 
