@@ -7,8 +7,8 @@
     - For category 1 the whole dataset will be used, excluding the entries used in the Test set
     - For category 2 a subset of the dataset will be used, those entries that have Side Effects and Indications available, again excluding the entries used in the Test set
 - Test set:
-    - A common test set will allow us to compare models against each other from both categories
-    - 20% subset of the dataset entries that have Chemical Descriptors and Side Effects and Indicators. This is to allow us to use compare the performance of the two different categories of models using the same test set
+    - Will be used to compare the models against against each other
+    - 20% subset of the dataset entries that have Chemical Descriptors and Side Effects and Indicators. This is to allow us to use compare the performance of the two different categories of models using the same test setperformance of the two different categories of models using the same test set
 
 ## Experiment 2: Try to build Regression models 
 - Regression models will make use of the LogBB as the label
