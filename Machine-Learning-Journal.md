@@ -2,7 +2,7 @@
 - Classification models will make use of the Class as the label
 - Two different model categories:
    - Category 1: Models with just the Chemical Descriptors used as features
-   - Category 2: Models with Chemical Descriptors and Side Effects and Indicators used as features (does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?)
+   - Category 2: Models with Chemical Descriptors, Side Effects and Indications used as features (does the addition of Side Effects and Indicators to the Chemical Descriptors improve our predictive performance?)
 - Training sets:
     - For category 1 the whole dataset will be used, excluding the entries used in the Test set
     - For category 2 a subset of the dataset will be used, those entries that have Side Effects and Indications available, again excluding the entries used in the Test set
