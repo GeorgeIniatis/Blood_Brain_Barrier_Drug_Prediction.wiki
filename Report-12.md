@@ -1,0 +1,8 @@
+- Streamlit App almost finished
+   - [Link](https://share.streamlit.io/georgeiniatis/blood_brain_barrier_drug_prediction/main/Streamlit_App/app.py)
+   - Multiple pages
+   - Used material from the wiki
+   - Need to finish Regression Models page
+- Questions/Topics to discuss
+   - Anything i should add/remove
+   - Overall structure of the web app
