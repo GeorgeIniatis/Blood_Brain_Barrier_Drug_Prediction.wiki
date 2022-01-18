@@ -31,6 +31,7 @@ Semester 1:
 
 Semester 2:
 * [Report 11 (11/01/2022)](Report-11)
+* [Report 12 (18/01/2022)](Report-12)
 
 ## Other Files
 * [Time Log](Time-Log)
