@@ -285,7 +285,11 @@ Supervisor: Dr. Jake Lever
 * *4 hours* Streamlit app work
 
 ## Week 18
+
 ### 17 Jan 2022
+* *4.5 hours* Streamlit app work
+
+### 18 Jan 2022
 * *4.5 hours* Streamlit app work
 
 
