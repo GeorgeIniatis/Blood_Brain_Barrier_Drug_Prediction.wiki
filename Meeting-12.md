@@ -1,3 +1,5 @@
+## Meeting Minutes
+
 This meeting focused on the Streamlit Web App
 
 Suggestions by Supervisor:
@@ -8,3 +10,7 @@ Suggestions by Supervisor:
    - Could help identify any deadspots that the models have or any specific compounds/drugs that the models have trouble with
    - Could be helpful for the future work section of the dissertation
    - Another section could also be added at the web app
+
+## Action Plan
+- Finish the Regression Models section in the web app
+- Have a look at error analysis and try to integrate it into the project
