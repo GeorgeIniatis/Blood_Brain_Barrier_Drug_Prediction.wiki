@@ -295,4 +295,10 @@ Supervisor: Dr. Jake Lever
 ### 19 Jan 2022
 * *0.5 hour* Meeting with supervisor & Writing meeting minutes and plan of action
 
+## Week 19
+
+### 24 Jan 2022
+* *2 hours* Streamlit app work
+
+
 
