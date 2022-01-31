@@ -306,4 +306,9 @@ Supervisor: Dr. Jake Lever
 ### 26 Jan 2022
 * *0.5 hour* Meeting with supervisor & Writing meeting minutes and plan of action
 
+## Week 20
+### 31 Jan 2022
+* *3 hours* Error analysis work
+
+
 
