@@ -13,3 +13,4 @@
    - SMILES involving special characters
    - Complexity issues
    - Diminishing returns trend
+- The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
