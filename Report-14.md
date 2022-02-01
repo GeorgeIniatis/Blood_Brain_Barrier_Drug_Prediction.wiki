@@ -1,0 +1,3 @@
+- Some error analysis work
+   - Plotted false negatives and pocitives using PCA but no clear pattern could be identified
+   - Used the [ELI5 Library](https://eli5.readthedocs.io/en/latest/overview.html) in order to get some insights into the model and prediction weights but again no pattern could be identified
