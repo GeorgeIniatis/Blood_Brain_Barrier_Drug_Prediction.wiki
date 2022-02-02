@@ -14,3 +14,9 @@
    - Complexity issues
    - Diminishing returns trend
 - The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
+-State your hypothesis early on and the all things you want to test
+- Make it easy for the marker to follow
+- The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
+- There does seem to be some grouping suggesting that there is some pattern that could be looked at in more detail but it would require some in depth chemical knowledge which we do not have
+- Systematic weakness to the classifier that could be negated by further exploring the errors Exploring methods for explainability
+- Could help chemist making use of this tool to better understand the model's results
