@@ -316,5 +316,10 @@ Supervisor: Dr. Jake Lever
 ### 02 Feb 2022
 * *1 hour* Meeting with supervisor & Writing meeting minutes and plan of action
 
+### 06 Feb 2022
+* *3 hours* LIME
+* *2.5 hours* Updating Streamlit App
+
+
 
 
