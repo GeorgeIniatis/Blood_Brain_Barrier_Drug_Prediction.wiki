@@ -1,0 +1,8 @@
+- LIME provided some useful results
+- Streamlit Web App Updates
+   - Added a section that explains the model's prediction using LIME
+   - Added another section that shows the model's weights using ELI5
+- Converted everything to csv
+- Questions/Topics to discuss
+   - Any tips for the dissertation
+   - Should I start working on a specific section like Background first
