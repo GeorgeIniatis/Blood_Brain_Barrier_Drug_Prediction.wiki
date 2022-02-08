@@ -324,6 +324,9 @@ Supervisor: Dr. Jake Lever
 * *3.5 hours* Updating Streamlit App
 * *1 hour* Making python files csv friendly
 
+### 07 Feb 2022
+* *3 hours* Dissertation work - Introduction
+
 
 
 
