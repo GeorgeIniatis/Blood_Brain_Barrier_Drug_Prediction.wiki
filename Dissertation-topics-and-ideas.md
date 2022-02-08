@@ -1,22 +1,31 @@
 - LogBB threshold used
 - Mention that there is some debate on the chemical descriptos and how they are calculated. Decided to use PubChem for all descriptors
 - Mention that Automated Google Searches were too noisy. Decided to use a more targeted approach
-- Do our experiments confirm the conclusions reached by Zhao et al.?
 - The nature of the problem itself. Binary or regression
 - Clearly explain where we got out data, what we collected and how we processed them
 - Clearly explain how the models were created and how they were validated and evaluated. What methods were used
-- By explain the whole process in a logical manner, people can recreate our work and check it for any mistakes
+- By explaining the whole process in a logical manner, people can recreate our work and check it for any mistakes
 - Report on the results gathered and discuss any possible conclusions
-- Create some graphs/visualisations
+- Create some graphs/visualisations and clearly explain them
 - Challenges faced when creating the dataset itself
    - Class imbalance. Can we actually know the real distributions of drugs and their BBB?
    - SMILES involving special characters
    - Complexity issues
    - Diminishing returns trend
 - The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
--State your hypothesis early on and the all things you want to test
-- Make it easy for the marker to follow
 - The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
 - There does seem to be some grouping suggesting that there is some pattern that could be looked at in more detail but it would require some in depth chemical knowledge which we do not have
 - Systematic weakness to the classifier that could be negated by further exploring the errors Exploring methods for explainability
 - Could help chemist making use of this tool to better understand the model's results
+
+- Conclusion
+   - Do our experiments confirm the conclusions reached by Zhao et al.?
+
+- General Notes
+   - Make sure everything you write has a purpose
+   - Make your arguments easy to follow for the markers
+   - State your hypothesis early on and the all things you want to test
+   - Keep personal stuff out of it
+   - Simplify where possible
+   - Good evaluation is critical
+   - Show your results good or bad. Reach an unbiased conclusion
