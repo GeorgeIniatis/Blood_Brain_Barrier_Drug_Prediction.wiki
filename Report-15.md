@@ -6,3 +6,4 @@
 - Questions/Topics to discuss
    - Any tips for the dissertation
    - Should I start working on a specific section like Background first
+   - Should I aim for 40 pages?30 pages?
