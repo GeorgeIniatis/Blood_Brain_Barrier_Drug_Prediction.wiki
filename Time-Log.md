@@ -332,6 +332,9 @@ Supervisor: Dr. Jake Lever
 * *0.5 hour* Meeting with supervisor & Writing meeting minutes and plan of action
 * *2.5 hours* Dissertation work - Background
 
+### 13 Feb 2022
+* *1.5 hours* Dissertation work - Background
+
 
 
 
