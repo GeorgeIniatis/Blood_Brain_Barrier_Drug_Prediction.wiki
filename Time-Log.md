@@ -333,7 +333,7 @@ Supervisor: Dr. Jake Lever
 * *2.5 hours* Dissertation work - Background
 
 ### 13 Feb 2022
-* *1.5 hours* Dissertation work - Background
+* *3 hours* Dissertation work - Background
 
 
 
