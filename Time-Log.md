@@ -335,9 +335,9 @@ Supervisor: Dr. Jake Lever
 ### 13 Feb 2022
 * *3 hours* Dissertation work - Background
 
-## Week 21
+## Week 22
 ### 14 Feb 2022
-* *2 hours* Dissertation work - Background
+* *3.5 hours* Dissertation work - Background
 
 
 
