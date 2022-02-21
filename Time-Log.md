@@ -348,6 +348,13 @@ Supervisor: Dr. Jake Lever
 ### 19 Feb 2022
 * *4.5 hours* Dissertation work - Requirements Analysis
 
+### 20 Feb 2022
+* *4 hours* Dissertation work - Requirements Analysis
+
+## Week 23
+### 21 Feb 2022
+* *3 hours* Dissertation work - Requirements Analysis
+
 
 
 
