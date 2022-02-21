@@ -1,4 +1,4 @@
--Dissertation work
+- Dissertation work
    - "Introduction", "Background", "Requirements Analysis" chapters done
    - Started working on "Design and Implementation" chapter
 
