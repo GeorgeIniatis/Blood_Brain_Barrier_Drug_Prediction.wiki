@@ -1,7 +1,5 @@
 ## Meeting Minutes
-Very short meeting discussing the dissertation
-
-Updated supervisor on the dissertation's progress 
+Very short meeting discussing the progress made on the dissertation
 
 We agreed that a 'Results & Evaluation' chapter made sense
 
