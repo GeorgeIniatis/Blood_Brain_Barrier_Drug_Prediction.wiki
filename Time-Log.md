@@ -358,6 +358,12 @@ Supervisor: Dr. Jake Lever
 ### 23 Feb 2022
 * *3 hours* Dissertation work - Design & Implementation
 
+### 25 Feb 2022
+* *2.5 hours* Dissertation work - Design & Implementation
+
+### 26 Feb 2022
+* *3 hours* Dissertation work - Design & Implementation
+
 
 
 
