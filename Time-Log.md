@@ -369,7 +369,7 @@ Supervisor: Dr. Jake Lever
 
 ## Week 24
 ### 28 Feb 2022
-* *3 hours* Dissertation work - Results & Evaluation
+* *2.5 hours* Dissertation work - Results & Evaluation
 
 
 
