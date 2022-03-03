@@ -374,5 +374,15 @@ Supervisor: Dr. Jake Lever
 ### 01 Mar 2022
 * *3 hours* Dissertation work - Results & Evaluation
 
+### 02 Mar 2022
+* *1.5 hours* Organising repo
+
+### 03 Mar 2022
+* *2 hours* Organising repo
+
+
+
+
+
 
 
