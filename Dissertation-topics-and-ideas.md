@@ -1,18 +1,7 @@
-- Mention that there is some debate on the chemical descriptos and how they are calculated. Decided to use PubChem for all descriptors
-- Report on the results gathered and discuss any possible conclusions
-- Challenges faced when creating the dataset itself
-   - Class imbalance. Can we actually know the real distributions of drugs and their BBB?
-   - SMILES involving special characters
-   - Complexity issues
-   - Diminishing returns trend
-- The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
 - The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
 - There does seem to be some grouping suggesting that there is some pattern that could be looked at in more detail but it would require some in depth chemical knowledge which we do not have
 - Systematic weakness to the classifier that could be negated by further exploring the errors Exploring methods for explainability
 - Could help chemist making use of this tool to better understand the model's results
-
-- Conclusion
-   - Do our experiments confirm the conclusions reached by Zhao et al.?
 
 - General Notes
    - Make sure everything you write has a purpose
