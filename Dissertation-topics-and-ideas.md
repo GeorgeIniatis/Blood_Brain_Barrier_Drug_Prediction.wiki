@@ -1,8 +1,3 @@
-- The dataset could definetely contain mislabelled drugs/compounds but given the nature of the problem we cannot identify these with any confidence
-- There does seem to be some grouping suggesting that there is some pattern that could be looked at in more detail but it would require some in depth chemical knowledge which we do not have
-- Systematic weakness to the classifier that could be negated by further exploring the errors Exploring methods for explainability
-- Could help chemist making use of this tool to better understand the model's results
-
 - General Notes
    - Make sure everything you write has a purpose
    - Make your arguments easy to follow for the markers
