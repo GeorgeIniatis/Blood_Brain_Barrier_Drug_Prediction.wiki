@@ -383,6 +383,13 @@ Supervisor: Dr. Jake Lever
 ### 05 Mar 2022
 * *3 hours* Dissertation work - Results & Evaluation
 
+### 06 Mar 2022
+* *3 hours* Dissertation work - Results & Evaluation
+
+## Week 25
+### 07 Mar 2022
+* *3 hours* Dissertation work - Conclusion
+
 
 
 
