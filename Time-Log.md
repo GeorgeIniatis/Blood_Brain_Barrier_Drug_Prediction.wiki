@@ -390,6 +390,9 @@ Supervisor: Dr. Jake Lever
 ### 07 Mar 2022
 * *3 hours* Dissertation work - Conclusion
 
+### 08 Mar 2022
+* *4 hours* Dissertation work - Checking
+
 
 
 
