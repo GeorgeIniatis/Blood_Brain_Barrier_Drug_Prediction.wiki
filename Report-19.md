@@ -1,0 +1,4 @@
+- Dissertation Work
+   - Checked for plagiarism
+   - Changed some of the headings and made the confusion matrix figure smaller
+   - Could i ask for some examples that need to be changed regarding the "paragraph overview sentence approach"
