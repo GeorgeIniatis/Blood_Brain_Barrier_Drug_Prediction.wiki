@@ -399,6 +399,9 @@ Supervisor: Dr. Jake Lever
 ### 11 Mar 2022
 * *1 hour* Dissertation work - Checking
 
+## Week 26
+### 16 Mar 2022
+* *0.5 hour* Meeting with supervisor & Writing meeting minutes and plan of action
 
 
 
