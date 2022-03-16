@@ -53,7 +53,7 @@ Semester 2:
 * [Research Journal](Research-Journal)
 * [Dataset Creation Journal](Dataset-Creation-Journal)
 * [Machine Learning Journal](Machine-Learning-Journal)
-* [Dissertation topics and ideas](Dissertation-topics-and-ideas)
+* [Dissertation Notes](Dissertation-Notes)
 
 ## References Quick Access
 * [Singh et al.](https://www.sciencedirect.com/science/article/pii/S1093326319303547) (A classification model for blood brain barrier penetration)
