@@ -403,6 +403,10 @@ Supervisor: Dr. Jake Lever
 ### 16 Mar 2022
 * *0.5 hour* Meeting with supervisor & Writing meeting minutes and plan of action
 
+## Week 27
+### 27 Mar 2022
+* *2 hours* Dissertation work - Abstract & Final adjustments
+
 
 
 
