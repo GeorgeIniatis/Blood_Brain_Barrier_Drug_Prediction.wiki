@@ -411,7 +411,7 @@
 * *5 hours* Dissertation & Presentation Work
 
 ### 30 Mar 2022
-* *4 hours* Presentation Work & Submission
+* *4.5 hours* Presentation Work & Submission
 
 
 
